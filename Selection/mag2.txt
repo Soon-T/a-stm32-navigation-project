@@ -1,0 +1,256 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 2 of 20 
+ 
+Formal release date: 4/3/2019 
+ 
+SPECIFICATIONS (Measurements @ 25C, unless otherwise noted; VDD=3.0V unless otherwise specified) 
+Parameter 
+Conditions 
+Min 
+Typ 
+Max 
+Units 
+Field Range (Each Axis) 
+Total applied field 
+ 
+8 
+ 
+G 
+Supply Voltage 
+VDD 
+2.8 
+3.0 
+3.6 
+V 
+VDDIO(I2Cinterface and INT) 
+2.8 
+3.0 
+3.6 
+V 
+Supply Voltage Rise Time 
+ 
+ 
+ 
+5.0 
+ms 
+Supply Current1,2 
+(7 measurements/second) 
+ 
+BW=00 
+ 
+450 
+ 
+µA 
+BW=01 
+ 
+225 
+ 
+µA 
+BW=10 
+ 
+112.5 
+ 
+µA 
+BW=11 
+ 
+32 
+ 
+µA 
+Power Down Current2 
+ 
+ 
+1.0 
+ 
+µA 
+Operating Temperature 
+ 
+-40 
+ 
+105 
+C 
+Storage Temperature 
+ 
+-55 
+ 
+125 
+C 
+Linearity Error2 
+(Best fit straight line) 
+FS=±8G 
+Happlied=±4G 
+ 
+0.1 
+ 
+%FS 
+Hysteresis2 
+3 sweeps across ±8G 
+ 
+0.01 
+ 
+%FS 
+Repeatability Error2 
+3 sweeps across ±8G 
+ 
+0.1 
+ 
+%FS 
+Alignment Error 
+ 
+ 
+1.0 
+3.0 
+Degrees 
+Transverse Sensitivity 
+ 
+ 
+0.8 
+ 
+% 
+Total RMS Noise2 
+BW=00 
+ 
+0.4 
+ 
+mG 
+BW=01 
+ 
+0.6 
+ 
+mG 
+BW=10 
+ 
+0.8 
+ 
+mG 
+BW=11 
+ 
+1.2 
+ 
+mG 
+Output Resolution 
+ 
+ 
+18 
+ 
+Bits 
+Max Output data rate2 
+BW=00 
+ 
+50 
+ 
+Hz 
+BW=01 
+ 
+100 
+ 
+Hz 
+BW=10 
+ 
+225 
+ 
+Hz 
+BW=11 
+ 
+580 
+ 
+Hz 
+BW=11(CM_Freq=111) 
+ 
+1000 
+ 
+Hz 
+Heading Accuracy3 
+ 
+ 
+1.0 
+ 
+Degrees 
+Sensitivity Accuracy4,5 
+ 
+8 G 
+ 
+5 
+ 
+% 
+With16bits operation 
+ 
+4096 
+ 
+Counts/G 
+With18bits operation 
+ 
+16384 
+ 
+Counts/G 
+Sensitivity Change Over 
+Temperature 
+-40~105 C 
+Delta from 25 C, 8 G 
+ 
+5 
+ 
+% 
+Null Field Output5 
+ 
+ 
+0.5 
+ 
+G 
+With16bits operation 
+ 
+32768 
+ 
+Counts  
+With18bits operation 
+ 
+131072 
+ 
+Counts 
+Null Field Output Change Over 
+Temperature using SET/RESET 
+-40~105 C 
+Delta from 25 C 
+ 
+3 
+ 
+mG 
+Temperature Sensor Output  
+ 
+ 
+0.8 
+ 
+C/Count 
+Disturbing Field6 
+ 
+ 
+10 
+ 
+G 
+Maximum Exposed Field 
+ 
+ 
+ 
+10,000 
+G 
+SET/RESET Repeatability 
+ 
+ 
+1 
+ 
+mG 
+1. 
+Supply current is proportional to how many measurements performed per second. 
+2. 
+Based on 3lots characterization result. 
+3. 
+MEMSIC product enables users to utilize heading accuracy to be 1.0 degree typical when using MEMSIC’s proprietary software or algorithm. 
+4. 
+Sensitivity of the orthogonal axes is analytically derived from raw data and is subsequently processed by MEMSIC software drivers. 
+5. 
+Based on shipment test result. 
+6. 
+This is the magnitude of external field that can be tolerated without changing the sensor characteristics. If the disturbing field is exceeded, a SET/RESET 
+operation is required to restore proper sensor operation. 
+ 
+ 

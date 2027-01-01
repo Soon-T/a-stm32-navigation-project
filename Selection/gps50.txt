@@ -1,0 +1,54 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+49 / 51 
+8 Appendix A References
+Table 18: Related Documents 
+Table 19: Terms and Abbreviations 
+SN 
+Document Name 
+Remark 
+[1]
+Quectel_L86_EVB_User Guide
+L86 EVB user guide
+[2]
+Quectel_L86_GNSS_Protocol_Specification
+L86 GNSS protocol specification
+[3]
+Quectel_GNSS_Modules_with_MTK_Engine_AN
+GNSS modules with MTK engine 
+application note 
+[4]
+Quectel_Module_Secondary_SMT_Application_Note
+Secondary 
+SMT 
+user 
+guide 
+for 
+Quectel  modules 
+Abbreviation 
+Description 
+AGPS
+Assisted GPS
+AIC
+Active Interference Cancellation
+CEP
+Circular Error Probable
+DGPS
+Differential GPS
+EASY
+Embedded Assist System
+EGNOS
+European Geostationary Navigation Overlay Service
+EPO
+Extended Prediction Orbit
+ESD 
+Electrostatic Discharge
+GPS
+Global Positioning System
+GNSS
+Global Navigation Satellite System
+GGA
+GPS Fix Data
+GLL 
+Geographic Position—Latitude/Longitude

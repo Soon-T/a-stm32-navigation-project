@@ -1,0 +1,8 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 20 of 20  
+Formal release date: 4/3/2019 
+PACKAGE DRAWING (LGA package) 
+ 
+LAND PATTERN 
+ 

@@ -1,0 +1,14 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+44 / 51 
+6.3. Top and Bottom Views of the Module 
+Figure 28: Top View of the Module 
+Figure 29: Bottom View of the Module 
+1.
+The chamfer of the patch antenna does not indicate the position of pin 1.
+2.
+These are rendering drawings of L86 module. For authentic appearance, please refer to the module
+from Quectel.
+L86-M33 
+NOTES 

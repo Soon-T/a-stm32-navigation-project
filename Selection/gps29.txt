@@ -1,0 +1,16 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+28 / 51 
+UART
+465 ms to 485 ms
+UTC 12:00:00
+UTC 12:00:01
+UTC 12:00:00
+UTC 12:00:01
+PPS
+Figure 14: PPS VS. NMEA Timing 
+This feature only supports 1 Hz NMEA output and baud rate at 14400–115200 bps. At baud rate of 9600 
+and 4800 bps, it only supports RMC NMEA sentence. Because at low baud rate, per second transmission 
+may exceed one second if there are many NMEA sentences output. This function can be enabled by 
+sending “$PMTK255,1*2D”, and the function can be disabled by sending “$PMTK255,0*2C”. 

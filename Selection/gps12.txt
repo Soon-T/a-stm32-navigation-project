@@ -1,0 +1,18 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+11 / 51 
+2.4. Evaluation Board 
+To help customers apply L86 module to applications of the customers, Quectel provides an Evaluation 
+Board (EVB) with micro USB serial cable and other peripherals to test the module. 
+For more details, please refer to the document [1]. 
+2.5. Supported Protocols 
+Table 2: Supported Protocols 
+Please refer to document [2] for details of NMEA standard protocol and MTK proprietary protocol. 
+Protocol 
+Type 
+NMEA 
+Output, ASCII, 0183, 4.0 
+PMTK 
+Input, MTK proprietary protocol 
+NOTE 

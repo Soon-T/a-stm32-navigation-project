@@ -1,0 +1,129 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 15 of 20  
+Formal release date: 4/3/2019 
+INT_meas_do
+ne_en 
+Writing “1” will enable the interrupt for completed measurements. Once a measurement is finished, 
+either magnetic field or temperature, an interrupt will be sent to the host. 
+Set 
+Writing “1”will cause the chip to do the Set operation, which will allow large set current to flow 
+through the sensor coils for 500ns. This bit is self-cleared at the end of Set operation. 
+Reset 
+Writing “1” will cause the chip to do the Reset operation, which will allow large reset current to flow 
+through the sensor coils for 500ns. This bit is self-cleared at the end of Reset operation. 
+Auto_SR_en 
+Writing “1” will enable the feature of automatic set/reset. 
+OTP Read 
+Writing “1” will let the device to read the OTP data again. This bit will be automatically reset to 0 
+after the shadow registers for OTP are refreshed. 
+Internal Control 1 
+ 
+Bit Name 
+Description 
+BW0& 
+BW1 
+Output resolution 
+BW1 
+BW0 
+Measurement Time Bandwidth 
+0 
+0 
+8ms 
+100Hz 
+0 
+1 
+4ms 
+200Hz 
+1 
+0 
+2ms 
+400Hz 
+1 
+1 
+0.5ms 
+800Hz 
+Note: X/Y/Z channel measurements are taken in parallel. 
+These bandwidth selection bits adjust the length of the decimation filter. They control the duration 
+of each measurement.  
+ 
+X-inhibit 
+Writing “1” will disable X channel. 
+ 
+Y/Z-inhibit 
+Writing “1” to the two bits will disable Y and Z channel. 
+SW_RST 
+Writing “1”will cause the part to reset, similar to power-up. It will clear all registers and also re-
+read OTP as part of its startup routine. The power on time is 10mS. 
+Internal Control 2 
+ 
+Control 
+Register 2 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 0BH 
+En_prd_s
+et 
+Prd_set[2:0] 
+Cmm_en 
+Cm_freq[2:0] 
+Reset Value 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+Mode 
+W 
+W 
+W 
+W 
+W 
+W 
+W 
+W 
+Control 
+Register 1 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 0AH 
+SW_ 
+RST 
+Reserved 
+YZ-inhibit 
+X-inhibit 
+BW1 
+BW0 
+Reset Value 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+Mode 
+W 
+W 
+W 
+W 
+W 
+W 
+W 
+W 

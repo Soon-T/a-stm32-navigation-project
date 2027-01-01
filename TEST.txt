@@ -1,0 +1,24 @@
+PASS connectivity/edge/spacing; min gap mm 0.15819805153395522
+PASS BOM/CPL 24 lines 43 sites
+PASS nominal body separation (0.6499999999999915, 'D2', 'F1')
+PASS KiCad file comparison: 43 parts, 190 pads including NC, 417 segments and 67 vias
+PASS Gerber and drills match source geometry
+PASS silkscreen vs mask
+PASS bottom copper readback, return path, GNSS keepout and 30 mm ground area 863.98
+PASS slots and paste
+PASS independent pin expectations, VDD3, VDDA, VBUS path, CC1/CC2 pull-downs and transient devices
+PASS BOM multiplicity, top side, position, design angles (vendor library rotations not tested)
+PASS mask apertures, outline segment count
+PASS Reset to main
+PASS 6 distance and bearing cases
+PASS 721 headings / 4 arrival transitions
+PASS RMC valid, invalid, limits, checksum
+PASS circular fusion
+PASS calibrated simulated compass / no fix blocks SET
+PASS simulated compass and IMU disconnect / recovery
+PASS simulated UART, SET, reboot, restored origin, north 111 m
+PASS isolated 111 m jump rejected, small step smoothed
+PASS arrival PWM enable / timeout clears fix and PWM
+PASS diagnostic mode LED / piezo key controls
+PASS 24 distinct factory codes match observed SMT list; 43 placements. Stock is time dependent.
+PASS uVision and command line BIN identical, SHA256 360098aee8700a11a13b0dc61856efa7b4001e1c7e0fd25a7b4518f29b2c96da

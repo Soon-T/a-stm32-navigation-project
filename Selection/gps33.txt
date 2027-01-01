@@ -1,0 +1,21 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+32 / 51 
+
+Make sure the antenna points to the sky.
+
+The performance of embedded patch antenna depends on the actual size of the ground plane around
+the module. It is recommended to design a 30 mm × 30 mm ground plane shown below. In addition,
+components, especially thick ones, cannot be placed in the areas in any case (interfering vias are not
+allowed either).
+30mm
+30mm
+Mother board 
+Figure 19: Recommended Ground Plane 
+
+Keep the patch antenna at least 10 mm away from other tall metal components. Otherwise, the
+antenna performance will be affected.
+Mother board 
+>10mm
+Figure 20: Recommended Distance between Module and Tall Metal Components 

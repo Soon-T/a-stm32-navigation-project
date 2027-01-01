@@ -1,0 +1,38 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+34 / 51 
+
+The RF part of L86 module is sensitive to temperature. Please keep them away from heat-emitting
+circuit.
+
+It is recommended to reserve an integrate ground layer to isolate the GNSS module from others.
+4.2. External Active Antenna 
+The following figure is a typical reference design with active antenna. In this mode, DC on the EX_ANT 
+pin is powered by VCC and supplies power to the external active antenna. 
+П matching circuit
+L86 Module
+EX_ANT
+Active 
+Antenna
+R1
+0R
+C1 NM
+C2 NM
+Figure 23: Reference Design for Active Antenna 
+C1, R1, C2 are reserved matching circuit for antenna impedance modification. By default, C1 and C2 are 
+not mounted; R1 is 0 Ω. In this mode, R1 must not be capacitance, as current will stream through R1 to 
+the active antenna. C1 and C2 must not be inductance or resistance to avoid short circuit. 
+The impedance of RF trace line in main PCB should be controlled as 50 Ω, and the trace length should be 
+kept as short as possible. 
+Table 9: Recommended Active Antenna Specification 
+Antenna Type 
+Specification 
+Active Antenna 
+GPS frequency: 1575.42 ±2 MHz 
+GLONASS frequency: 1602 ±4 MHz 
+VSWR: typ. < 2 
+Polarization: RHCP or Linear 
+Noise figure: < 1.5 dB 
+Gain (antenna): > –2 dBi 
+Gain (embedded LNA): typ. 20 dB  

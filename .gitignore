@@ -1,0 +1,12 @@
+# Keil 编译产物
+/Software/Objects/
+/Software/Listings/
+/Software/*.o
+/Software/*.axf
+/Software/uv_build.txt
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+/Engineering/groundtest.tmp

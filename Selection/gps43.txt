@@ -1,0 +1,6 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+42 / 51 
+6.2. Bottom View Dimensions and Recommended Footprint 
+Figure 26: Bottom View Dimensions (Unit: mm) 

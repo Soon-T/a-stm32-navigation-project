@@ -1,0 +1,10 @@
+ 
+ 
+ 
+ 
+L86 Hardware Design 
+GNSS Module Series 
+Rev. L86_Hardware_Design_V1.3 
+ Date: 2020-04-29 
+Status: Released 
+www.quectel.com

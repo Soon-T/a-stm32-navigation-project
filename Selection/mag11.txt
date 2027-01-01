@@ -1,0 +1,82 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 11 of 20  
+Formal release date: 4/3/2019 
+1
+2
+3
+4
+12
+11
+10
+9
+5
+6
+7
+8
+16
+15
+14
+13
+VDD
+NC
+SPI_CS
+NC
+GND
+CAP
+GND
+VDDIO
+NC
+INT
+SDA/SPI_SDI
+NC
+NC
+NC
+SPI_SDO
+1uF
+10uF
+Power
+2.8~3.6V
+SCL/SPI_SCK
+ 
+ 
+<Top View> 
+SPI Single Supply Connection 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PIN DESCRIPTIONS 
+CAP– This is the supply input for SET/RESET coil. 
+MEMSIC recommends a minimum 10 uF low ESR 
+capacitor placed in close proximity to the CAP pin. 
+GND– This is the ground pin for the magnetic sensor. 
+SDA/SPI_SDI – This pin is the I2C/SPI serial data line, 
+and operates in I2C FAST (400 KHz)/SPI mode.  
+SCL/SPI_SCK– This pin is the I2C/SPI serial clock line, 
+and operates in FAST (400 KHz)/SPI mode. 
+SPI_CS – This pin is chip select line for SPI (active 
+low). Tie to VDDIO for I²C Interface. 
+SPI_SDO – This pin the SPI serial data out line. 
+VDD–This pin is the power supply of the ASIC. 
+VDDIO–This pin is the power supply of the digital 
+interface of the ASIC. 
+INT– This pin is Interrupt output. Active High. It is held 
+as hi-Z until an interrupt function is enabled. 
+Note: VDD and CAP pins are shorted together inside 
+the device. 
+ 
+ 

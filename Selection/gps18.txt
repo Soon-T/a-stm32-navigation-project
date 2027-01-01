@@ -1,0 +1,39 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+17 / 51 
+3.4.2. Standby Mode 
+Standby mode is a low-power-consumption mode. In standby mode, the internal core and I/O power 
+domain are still active, but RF and TCXO are powered off, and the module stops satellite search and 
+navigation. UART is still accessible through PMTK commands or any other data, but there is no NMEA 
+messages output. 
+Sending PMTK command “$PMTK161,0*28” will make L86 module enter standby mode. Sending any 
+data via UART can wake the module up. When the module exits from standby mode, it will use all internal 
+aiding information like GPS time, Ephemeris, Last Position, etc., resulting to the fastest possible TTFF in 
+either Hot or Warm start. The typical standby current consumption in this way is about 1 mA @ VCC = 
+3.3V. 
+When the external active antenna is used, an additional current about 10 mA will be consumed because 
+the VCC still supplies power for external active antenna in standby mode. 
+3.4.3. Backup Mode 
+Less power is consumed in the backup mode compared with that consumed in the standby mode. In this 
+mode, the module stops acquiring and tracking satellites. UART is not accessible. But the backed-up 
+memory in RTC domain which contains all the necessary GNSS information for quick start-up and a small 
+amount of user configuration variables is alive. Due to the backed-up memory, EASY technology is 
+available. 
+There are two methods of entering backup mode and returning to full-on mode: 
+
+Sending command “$PMTK225,4*2F” (used to turn on the switch as indicated with the red line in
+Figure 3) to enter backup mode permanently. The only way to wake up the module is to pull
+FORCE_ON to high (which turns off the switch in Figure 3). The typical current required in this way to
+enter backup mode can be 840 µA.
+
+Cutting off the power supply of the VCC pin and keeping the V_BCKP pin powered on, so that the
+module enters backup mode from the full-on mode. Provided that the VCC pin is powered on, the
+module will return to the full-on mode immediately.
+EASY 
+Enable 
+EASY will be disabled automatically when 
+update rate exceeds 1 Hz.
+GNSS 
+GPS + GLONASS 
+NOTE 

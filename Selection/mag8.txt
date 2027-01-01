@@ -1,0 +1,53 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 8 of 20 
+ 
+Formal release date: 4/3/2019 
+SPI Read in 3-wires mode 
+ 
+ 
+ 
+ 
+ 
+The part can be configured as 3-wires SPI read mode, by write “1” to Internal Control Register 3 (0CH), bit 6 before 
+reading command. 
+The SPI Read command is performed with 16 clocks pulses:  
+bit 0: READ bit. The value is 1. 
+bit 1: don’t care.  
+bit 2-7: address AD(5:0). This is the address field of the indexed register. 
+bit 8-15: data DO(7:0) (read mode). This is the data that will be read from the device (MSB first). Multiple write 
+command is also available in 3-wires mode. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

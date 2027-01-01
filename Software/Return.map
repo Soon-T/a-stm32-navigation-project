@@ -1,0 +1,474 @@
+Component: Arm Compiler for Embedded 6.21 Tool: armlink [5ec1fa00]
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../clib/microlib/errno.c                 0x00000000   Number         0  errno.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry2.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry5.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11b.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llshl.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llushr.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llsshr.o ABSOLUTE
+    ../clib/microlib/string/memcmp.c         0x00000000   Number         0  memcmp.o ABSOLUTE
+    ../clib/microlib/string/memset.c         0x00000000   Number         0  memseta.o ABSOLUTE
+    ../clib/microlib/string/strcmp.c         0x00000000   Number         0  strcmp.o ABSOLUTE
+    ../clib/microlib/string/strlen.c         0x00000000   Number         0  strlen.o ABSOLUTE
+    ../clib/microlib/string/strncmp.c        0x00000000   Number         0  strncmp.o ABSOLUTE
+    ../clib/microlib/stubs.s                 0x00000000   Number         0  iusefp.o ABSOLUTE
+    ../fplib/microlib/fpadd.c                0x00000000   Number         0  dadd.o ABSOLUTE
+    ../fplib/microlib/fpcmp.c                0x00000000   Number         0  dcmple.o ABSOLUTE
+    ../fplib/microlib/fpcmp.c                0x00000000   Number         0  dcmplt.o ABSOLUTE
+    ../fplib/microlib/fpcmp.c                0x00000000   Number         0  dcmpge.o ABSOLUTE
+    ../fplib/microlib/fpcmp.c                0x00000000   Number         0  dcmpgt.o ABSOLUTE
+    ../fplib/microlib/fpdiv.c                0x00000000   Number         0  ddiv.o ABSOLUTE
+    ../fplib/microlib/fpepilogue.c           0x00000000   Number         0  depilogue.o ABSOLUTE
+    ../fplib/microlib/fpfix.c                0x00000000   Number         0  dfixi.o ABSOLUTE
+    ../fplib/microlib/fpflt.c                0x00000000   Number         0  dflti.o ABSOLUTE
+    ../fplib/microlib/fpflt.c                0x00000000   Number         0  dfltui.o ABSOLUTE
+    ../fplib/microlib/fpmul.c                0x00000000   Number         0  dmul.o ABSOLUTE
+    ../fplib/microlib/fpscalb.c              0x00000000   Number         0  dscalb.o ABSOLUTE
+    ../fplib/microlib/fpsqrt.c               0x00000000   Number         0  dsqrt.o ABSOLUTE
+    ../mathlib/atan.c                        0x00000000   Number         0  atan.o ABSOLUTE
+    ../mathlib/atan2.c                       0x00000000   Number         0  atan2.o ABSOLUTE
+    ../mathlib/cos.c                         0x00000000   Number         0  cos.o ABSOLUTE
+    ../mathlib/cos_i.c                       0x00000000   Number         0  cos_i.o ABSOLUTE
+    ../mathlib/dunder.c                      0x00000000   Number         0  dunder.o ABSOLUTE
+    ../mathlib/fpclassify.c                  0x00000000   Number         0  fpclassify.o ABSOLUTE
+    ../mathlib/poly.c                        0x00000000   Number         0  poly.o ABSOLUTE
+    ../mathlib/qnan.c                        0x00000000   Number         0  qnan.o ABSOLUTE
+    ../mathlib/rred.c                        0x00000000   Number         0  rred.o ABSOLUTE
+    ../mathlib/sin.c                         0x00000000   Number         0  sin.o ABSOLUTE
+    ../mathlib/sin_i.c                       0x00000000   Number         0  sin_i.o ABSOLUTE
+    ../mathlib/sqrt.c                        0x00000000   Number         0  sqrt.o ABSOLUTE
+    cdcmple.s                                0x00000000   Number         0  cdcmple.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    handlers.s                               0x00000000   Number         0  handlers.o ABSOLUTE
+    init.s                                   0x00000000   Number         0  init.o ABSOLUTE
+    main.c                                   0x00000000   Number         0  main.o ABSOLUTE
+    __tagsym$$used.0                         0x08000000   Number         0  main.o(VECTORS)
+    .ARM.Collect$$$$00000000                 0x080000d8   Section        0  entry.o(.ARM.Collect$$$$00000000)
+    .ARM.Collect$$$$00000001                 0x080000d8   Section        4  entry2.o(.ARM.Collect$$$$00000001)
+    .ARM.Collect$$$$00000004                 0x080000dc   Section        4  entry5.o(.ARM.Collect$$$$00000004)
+    .ARM.Collect$$$$00000008                 0x080000e0   Section        0  entry7b.o(.ARM.Collect$$$$00000008)
+    .ARM.Collect$$$$0000000A                 0x080000e0   Section        0  entry8b.o(.ARM.Collect$$$$0000000A)
+    .ARM.Collect$$$$0000000B                 0x080000e0   Section        8  entry9a.o(.ARM.Collect$$$$0000000B)
+    __lit__00000000                          0x080000e8   Data           4  entry2.o(.ARM.Collect$$$$00002712)
+    .ARM.Collect$$$$0000000D                 0x080000e8   Section        0  entry10a.o(.ARM.Collect$$$$0000000D)
+    .ARM.Collect$$$$0000000F                 0x080000e8   Section        0  entry11a.o(.ARM.Collect$$$$0000000F)
+    .ARM.Collect$$$$00002712                 0x080000e8   Section        4  entry2.o(.ARM.Collect$$$$00002712)
+    .text                                    0x080000ec   Section        0  memseta.o(.text)
+    .text                                    0x08000110   Section        0  strlen.o(.text)
+    .text                                    0x0800011e   Section        0  strcmp.o(.text)
+    .text                                    0x0800013a   Section        0  memcmp.o(.text)
+    .text                                    0x08000154   Section        0  strncmp.o(.text)
+    .text                                    0x08000172   Section        0  dadd.o(.text)
+    .text                                    0x080002c0   Section        0  dmul.o(.text)
+    .text                                    0x080003a4   Section        0  ddiv.o(.text)
+    .text                                    0x08000482   Section        0  dcmple.o(.text)
+    .text                                    0x080004b8   Section        0  dcmplt.o(.text)
+    .text                                    0x080004ee   Section        0  dcmpge.o(.text)
+    .text                                    0x08000524   Section        0  dcmpgt.o(.text)
+    .text                                    0x0800055a   Section        0  dflti.o(.text)
+    .text                                    0x0800057c   Section        0  dfltui.o(.text)
+    .text                                    0x08000596   Section        0  dfixi.o(.text)
+    .text                                    0x080005d4   Section        0  llshl.o(.text)
+    .text                                    0x080005f2   Section        0  llushr.o(.text)
+    .text                                    0x08000612   Section        0  llsshr.o(.text)
+    .text                                    0x08000636   Section        0  iusefp.o(.text)
+    .text                                    0x08000636   Section        0  depilogue.o(.text)
+    .text                                    0x080006f0   Section        0  dsqrt.o(.text)
+    .text                                    0x08000794   Section       48  cdcmple.o(.text)
+    .text                                    0x080007c4   Section       48  init.o(.text)
+    .text                                    0x080007f4   Section        0  dscalb.o(.text)
+    [Anonymous Symbol]                       0x08000822   Section        0  main.o(.text.Reset)
+    [Anonymous Symbol]                       0x08000826   Section        0  main.o(.text.arrival)
+    bit                                      0x0800083d   Thumb Code    72  main.o(.text.bit)
+    [Anonymous Symbol]                       0x0800083c   Section        0  main.o(.text.bit)
+    coord                                    0x08000885   Thumb Code   328  main.o(.text.coord)
+    [Anonymous Symbol]                       0x08000884   Section        0  main.o(.text.coord)
+    flush                                    0x080009cd   Thumb Code   206  main.o(.text.flush)
+    [Anonymous Symbol]                       0x080009cc   Section        0  main.o(.text.flush)
+    [Anonymous Symbol]                       0x08000a9a   Section        0  main.o(.text.fuse)
+    gps                                      0x08000b39   Thumb Code   906  main.o(.text.gps)
+    [Anonymous Symbol]                       0x08000b38   Section        0  main.o(.text.gps)
+    label                                    0x08000ec5   Thumb Code   132  main.o(.text.label)
+    [Anonymous Symbol]                       0x08000ec4   Section        0  main.o(.text.label)
+    line                                     0x08000f49   Thumb Code   106  main.o(.text.line)
+    [Anonymous Symbol]                       0x08000f48   Section        0  main.o(.text.line)
+    [Anonymous Symbol]                       0x08000fb4   Section        0  main.o(.text.main)
+    [Anonymous Symbol]                       0x080020f4   Section        0  main.o(.text.navigate)
+    num                                      0x08002359   Thumb Code   134  main.o(.text.num)
+    [Anonymous Symbol]                       0x08002358   Section        0  main.o(.text.num)
+    rd                                       0x080023e1   Thumb Code   142  main.o(.text.rd)
+    [Anonymous Symbol]                       0x080023e0   Section        0  main.o(.text.rd)
+    [Anonymous Symbol]                       0x08002470   Section        0  main.o(.text.rmc)
+    save                                     0x080025d1   Thumb Code   156  main.o(.text.save)
+    [Anonymous Symbol]                       0x080025d0   Section        0  main.o(.text.save)
+    [Anonymous Symbol]                       0x0800266c   Section        0  main.o(.text.sector)
+    send                                     0x080026a5   Thumb Code    32  main.o(.text.send)
+    [Anonymous Symbol]                       0x080026a4   Section        0  main.o(.text.send)
+    start                                    0x080026c5   Thumb Code    74  main.o(.text.start)
+    [Anonymous Symbol]                       0x080026c4   Section        0  main.o(.text.start)
+    [Anonymous Symbol]                       0x0800270e   Section        0  main.o(.text.tick)
+    [Anonymous Symbol]                       0x0800271e   Section        0  main.o(.text.uart)
+    wr                                       0x08002769   Thumb Code    84  main.o(.text.wr)
+    [Anonymous Symbol]                       0x08002768   Section        0  main.o(.text.wr)
+    wrap                                     0x080027bd   Thumb Code   128  main.o(.text.wrap)
+    [Anonymous Symbol]                       0x080027bc   Section        0  main.o(.text.wrap)
+    i.__ARM_fpclassify                       0x0800283c   Section        0  fpclassify.o(i.__ARM_fpclassify)
+    i.__ieee754_rem_pio2                     0x08002864   Section        0  rred.o(i.__ieee754_rem_pio2)
+    i.__kernel_cos                           0x08002bec   Section        0  cos_i.o(i.__kernel_cos)
+    i.__kernel_poly                          0x08002ce8   Section        0  poly.o(i.__kernel_poly)
+    i.__kernel_sin                           0x08002d94   Section        0  sin_i.o(i.__kernel_sin)
+    i.__mathlib_dbl_infnan                   0x08002e80   Section        0  dunder.o(i.__mathlib_dbl_infnan)
+    i.__mathlib_dbl_infnan2                  0x08002e86   Section        0  dunder.o(i.__mathlib_dbl_infnan2)
+    i.__mathlib_dbl_invalid                  0x08002e8a   Section        0  dunder.o(i.__mathlib_dbl_invalid)
+    i.__mathlib_dbl_underflow                0x08002e98   Section        0  dunder.o(i.__mathlib_dbl_underflow)
+    i.__scatterload_copy                     0x08002ea8   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x08002eb6   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x08002eb8   Section       14  handlers.o(i.__scatterload_zeroinit)
+    i.__set_errno                            0x08002ec8   Section        0  errno.o(i.__set_errno)
+    i.atan                                   0x08002ed4   Section        0  atan.o(i.atan)
+    i.atan2                                  0x080030f4   Section        0  atan2.o(i.atan2)
+    i.cos                                    0x08003290   Section        0  cos.o(i.cos)
+    i.sin                                    0x0800332c   Section        0  sin.o(i.sin)
+    i.sqrt                                   0x080033cc   Section        0  sqrt.o(i.sqrt)
+    atanhi                                   0x08003418   Data          32  atan.o(.constdata)
+    .constdata                               0x08003418   Section      152  atan.o(.constdata)
+    atanlo                                   0x08003438   Data          32  atan.o(.constdata)
+    aTodd                                    0x08003458   Data          40  atan.o(.constdata)
+    aTeven                                   0x08003480   Data          48  atan.o(.constdata)
+    C                                        0x080034b0   Data          48  cos_i.o(.constdata)
+    .constdata                               0x080034b0   Section       48  cos_i.o(.constdata)
+    .constdata                               0x080034e0   Section        8  qnan.o(.constdata)
+    pio2s                                    0x080034e8   Data          48  rred.o(.constdata)
+    .constdata                               0x080034e8   Section      204  rred.o(.constdata)
+    twooverpi                                0x08003518   Data         156  rred.o(.constdata)
+    S                                        0x080035b8   Data          40  sin_i.o(.constdata)
+    .constdata                               0x080035b8   Section       40  sin_i.o(.constdata)
+    arrow.t                                  0x080035e0   Data          32  main.o(.rodata.cst32)
+    label.f                                  0x08003600   Data         195  main.o(.rodata.label.f)
+    .L.str.17                                0x080036c3   Data           4  main.o(.rodata.str1.1)
+    [Anonymous Symbol]                       0x080036c3   Section        0  main.o(.rodata.str1.1)
+    .L.str.19                                0x080036c7   Data          14  main.o(.rodata.str1.1)
+    .L.str.4                                 0x080036d5   Data          10  main.o(.rodata.str1.1)
+    .L.str.23                                0x080036df   Data          22  main.o(.rodata.str1.1)
+    .L.str.21                                0x080036f5   Data          21  main.o(.rodata.str1.1)
+    .L.str.7                                 0x0800370a   Data          14  main.o(.rodata.str1.1)
+    .L.str.5                                 0x08003718   Data          12  main.o(.rodata.str1.1)
+    .L.str.20                                0x08003724   Data           5  main.o(.rodata.str1.1)
+    .L.str.12                                0x08003729   Data          19  main.o(.rodata.str1.1)
+    .L.str.37                                0x0800373c   Data          12  main.o(.rodata.str1.1)
+    .L.str.11                                0x08003748   Data           5  main.o(.rodata.str1.1)
+    .L.str.13                                0x0800374d   Data          15  main.o(.rodata.str1.1)
+    .L.str.3                                 0x0800375c   Data          15  main.o(.rodata.str1.1)
+    .L.str.10                                0x0800376b   Data           9  main.o(.rodata.str1.1)
+    .L.str.9                                 0x08003774   Data          11  main.o(.rodata.str1.1)
+    .L.str.8                                 0x0800377f   Data           8  main.o(.rodata.str1.1)
+    .L.str.6                                 0x08003787   Data           7  main.o(.rodata.str1.1)
+    _errno                                   0x20000000   Data           4  errno.o(.data)
+    .data                                    0x20000000   Section        4  errno.o(.data)
+    utc                                      0x20000004   Data           9  main.o(.data.utc)
+    accept.candidate                         0x20000010   Data           8  main.o(.bss.accept.candidate)
+    accept.pending                           0x20000018   Data           1  main.o(.bss.accept.pending)
+    accept.when                              0x2000001c   Data           4  main.o(.bss.accept.when)
+    alarmTime                                0x20000020   Data           4  main.o(.bss.alarmTime)
+    anchor                                   0x20000028   Data           8  main.o(.bss.anchor)
+    arrived                                  0x20000030   Data           4  main.o(.bss.arrived)
+    az                                       0x20000034   Data           4  main.o(.bss.az)
+    bias                                     0x20000038   Data           8  main.o(.bss.bias)
+    buf                                      0x20000040   Data        1024  main.o(.bss.buf)
+    cal                                      0x20000440   Data           1  main.o(.bss.cal)
+    cfg                                      0x20000444   Data          40  main.o(.bss.cfg)
+    dist                                     0x2000046c   Data           4  main.o(.bss.dist)
+    err                                      0x20000470   Data           4  main.o(.bss.err)
+    fixTime                                  0x20000474   Data           4  main.o(.bss.fixTime)
+    gps.k                                    0x20000478   Data           4  main.o(.bss.gps.k)
+    gps.s                                    0x2000047c   Data         120  main.o(.bss.gps.s)
+    head                                     0x200004f4   Data           4  main.o(.bss.head)
+    here                                     0x200004f8   Data           8  main.o(.bss.here)
+    imuok                                    0x20000500   Data           4  main.o(.bss.imuok)
+    leftX                                    0x20000504   Data           4  main.o(.bss.leftX)
+    leftY                                    0x20000508   Data           4  main.o(.bss.leftY)
+    magTime                                  0x2000050c   Data           4  main.o(.bss.magTime)
+    magok                                    0x20000510   Data           1  main.o(.bss.magok)
+    moveTime                                 0x20000514   Data           4  main.o(.bss.moveTime)
+    moving                                   0x20000518   Data           4  main.o(.bss.moving)
+    ms                                       0x2000051c   Data           4  main.o(.bss.ms)
+    oledAddr                                 0x20000520   Data           1  main.o(.bss.oledAddr)
+    page                                     0x20000524   Data           4  main.o(.bss.page)
+    rightX                                   0x20000528   Data           4  main.o(.bss.rightX)
+    rightY                                   0x2000052c   Data           4  main.o(.bss.rightY)
+    rx                                       0x20000530   Data         512  main.o(.bss.rx)
+    sample.last                              0x20000730   Data           4  main.o(.bss.sample.last)
+    tail                                     0x20000734   Data           4  main.o(.bss.tail)
+    valid                                    0x20000738   Data           1  main.o(.bss.valid)
+    yaw                                      0x20000740   Data           8  main.o(.bss.yaw)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv4$P$D$K$B$S$PE$A:L22UL41UL21$X:L11$S22US41US21$IEEE1$IW$USESV6$~STKCKD$USESV7$WCHAR32$ENUMINT$~SHL$OTIME$ROPI$IEEEX$MICROLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __decompress                              - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _microlib_exit                            - Undefined Weak Reference
+    vectors                                  0x08000000   Data         216  main.o(VECTORS)
+    __main                                   0x080000d9   Thumb Code     0  entry.o(.ARM.Collect$$$$00000000)
+    _main_stk                                0x080000d9   Thumb Code     0  entry2.o(.ARM.Collect$$$$00000001)
+    _main_scatterload                        0x080000dd   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    __main_after_scatterload                 0x080000e1   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    _main_clock                              0x080000e1   Thumb Code     0  entry7b.o(.ARM.Collect$$$$00000008)
+    _main_cpp_init                           0x080000e1   Thumb Code     0  entry8b.o(.ARM.Collect$$$$0000000A)
+    _main_init                               0x080000e1   Thumb Code     0  entry9a.o(.ARM.Collect$$$$0000000B)
+    __rt_final_cpp                           0x080000e9   Thumb Code     0  entry10a.o(.ARM.Collect$$$$0000000D)
+    __rt_final_exit                          0x080000e9   Thumb Code     0  entry11a.o(.ARM.Collect$$$$0000000F)
+    __aeabi_memset                           0x080000ed   Thumb Code    14  memseta.o(.text)
+    __aeabi_memset4                          0x080000ed   Thumb Code     0  memseta.o(.text)
+    __aeabi_memset8                          0x080000ed   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr                           0x080000fb   Thumb Code     4  memseta.o(.text)
+    __aeabi_memclr4                          0x080000fb   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr8                          0x080000fb   Thumb Code     0  memseta.o(.text)
+    _memset$wrapper                          0x080000ff   Thumb Code    18  memseta.o(.text)
+    strlen                                   0x08000111   Thumb Code    14  strlen.o(.text)
+    strcmp                                   0x0800011f   Thumb Code    28  strcmp.o(.text)
+    memcmp                                   0x0800013b   Thumb Code    26  memcmp.o(.text)
+    strncmp                                  0x08000155   Thumb Code    30  strncmp.o(.text)
+    __aeabi_dadd                             0x08000173   Thumb Code   322  dadd.o(.text)
+    __aeabi_dsub                             0x080002b5   Thumb Code     6  dadd.o(.text)
+    __aeabi_drsub                            0x080002bb   Thumb Code     6  dadd.o(.text)
+    __aeabi_dmul                             0x080002c1   Thumb Code   228  dmul.o(.text)
+    __aeabi_ddiv                             0x080003a5   Thumb Code   222  ddiv.o(.text)
+    __aeabi_dcmple                           0x08000483   Thumb Code    54  dcmple.o(.text)
+    __aeabi_dcmplt                           0x080004b9   Thumb Code    54  dcmplt.o(.text)
+    __aeabi_dcmpge                           0x080004ef   Thumb Code    54  dcmpge.o(.text)
+    __aeabi_dcmpgt                           0x08000525   Thumb Code    54  dcmpgt.o(.text)
+    __aeabi_i2d                              0x0800055b   Thumb Code    34  dflti.o(.text)
+    __aeabi_ui2d                             0x0800057d   Thumb Code    26  dfltui.o(.text)
+    __aeabi_d2iz                             0x08000597   Thumb Code    62  dfixi.o(.text)
+    __aeabi_llsl                             0x080005d5   Thumb Code    30  llshl.o(.text)
+    _ll_shift_l                              0x080005d5   Thumb Code     0  llshl.o(.text)
+    __aeabi_llsr                             0x080005f3   Thumb Code    32  llushr.o(.text)
+    _ll_ushift_r                             0x080005f3   Thumb Code     0  llushr.o(.text)
+    __aeabi_lasr                             0x08000613   Thumb Code    36  llsshr.o(.text)
+    _ll_sshift_r                             0x08000613   Thumb Code     0  llsshr.o(.text)
+    __I$use$fp                               0x08000637   Thumb Code     0  iusefp.o(.text)
+    _double_round                            0x08000637   Thumb Code    30  depilogue.o(.text)
+    _double_epilogue                         0x08000655   Thumb Code   156  depilogue.o(.text)
+    _dsqrt                                   0x080006f1   Thumb Code   162  dsqrt.o(.text)
+    __aeabi_cdcmpeq                          0x08000795   Thumb Code     0  cdcmple.o(.text)
+    __aeabi_cdcmple                          0x08000795   Thumb Code    48  cdcmple.o(.text)
+    __scatterload                            0x080007c5   Thumb Code    38  init.o(.text)
+    __scatterload_rt2                        0x080007c5   Thumb Code     0  init.o(.text)
+    __ARM_scalbn                             0x080007f5   Thumb Code    46  dscalb.o(.text)
+    scalbn                                   0x080007f5   Thumb Code     0  dscalb.o(.text)
+    Reset                                    0x08000823   Thumb Code     4  main.o(.text.Reset)
+    arrival                                  0x08000827   Thumb Code    20  main.o(.text.arrival)
+    fuse                                     0x08000a9b   Thumb Code   156  main.o(.text.fuse)
+    main                                     0x08000fb5   Thumb Code  4212  main.o(.text.main)
+    navigate                                 0x080020f5   Thumb Code   612  main.o(.text.navigate)
+    rmc                                      0x08002471   Thumb Code   340  main.o(.text.rmc)
+    sector                                   0x0800266d   Thumb Code    56  main.o(.text.sector)
+    tick                                     0x0800270f   Thumb Code    16  main.o(.text.tick)
+    uart                                     0x0800271f   Thumb Code    74  main.o(.text.uart)
+    __ARM_fpclassify                         0x0800283d   Thumb Code    40  fpclassify.o(i.__ARM_fpclassify)
+    __ieee754_rem_pio2                       0x08002865   Thumb Code   828  rred.o(i.__ieee754_rem_pio2)
+    __kernel_cos                             0x08002bed   Thumb Code   230  cos_i.o(i.__kernel_cos)
+    __kernel_poly                            0x08002ce9   Thumb Code   170  poly.o(i.__kernel_poly)
+    __kernel_sin                             0x08002d95   Thumb Code   224  sin_i.o(i.__kernel_sin)
+    __mathlib_dbl_infnan                     0x08002e81   Thumb Code     6  dunder.o(i.__mathlib_dbl_infnan)
+    __mathlib_dbl_infnan2                    0x08002e87   Thumb Code     4  dunder.o(i.__mathlib_dbl_infnan2)
+    __mathlib_dbl_invalid                    0x08002e8b   Thumb Code    12  dunder.o(i.__mathlib_dbl_invalid)
+    __mathlib_dbl_underflow                  0x08002e99   Thumb Code    10  dunder.o(i.__mathlib_dbl_underflow)
+    __scatterload_copy                       0x08002ea9   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x08002eb7   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x08002eb9   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    __set_errno                              0x08002ec9   Thumb Code     6  errno.o(i.__set_errno)
+    atan                                     0x08002ed5   Thumb Code   474  atan.o(i.atan)
+    atan2                                    0x080030f5   Thumb Code   374  atan2.o(i.atan2)
+    cos                                      0x08003291   Thumb Code   148  cos.o(i.cos)
+    sin                                      0x0800332d   Thumb Code   150  sin.o(i.sin)
+    sqrt                                     0x080033cd   Thumb Code    76  sqrt.o(i.sqrt)
+    __mathlib_zero                           0x080034e0   Data           8  qnan.o(.constdata)
+    Region$$Table$$Base                      0x08003790   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x080037b0   Number         0  anon$$obj.o(Region$$Table)
+    __initial_sp                             0x20005000   Number         0  main.o ABSOLUTE
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x08000823
+
+  Load Region LR_ROM (Base: 0x08000000, Size: 0x000037c0, Max: 0x0000f800, ABSOLUTE)
+
+    Execution Region ER_ROM (Base: 0x08000000, Size: 0x000037b0, Max: 0x0000f800, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x08000000   0x000000d8   Data   RO           50    VECTORS             main.o
+    0x080000d8   0x00000000   Code   RO          104  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
+    0x080000d8   0x00000004   Code   RO          168    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
+    0x080000dc   0x00000004   Code   RO          171    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
+    0x080000e0   0x00000000   Code   RO          173    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
+    0x080000e0   0x00000000   Code   RO          175    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
+    0x080000e0   0x00000008   Code   RO          176    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
+    0x080000e8   0x00000000   Code   RO          178    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
+    0x080000e8   0x00000000   Code   RO          180    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
+    0x080000e8   0x00000004   Code   RO          169    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
+    0x080000ec   0x00000024   Code   RO          107    .text               mc_w.l(memseta.o)
+    0x08000110   0x0000000e   Code   RO          109    .text               mc_w.l(strlen.o)
+    0x0800011e   0x0000001c   Code   RO          111    .text               mc_w.l(strcmp.o)
+    0x0800013a   0x0000001a   Code   RO          113    .text               mc_w.l(memcmp.o)
+    0x08000154   0x0000001e   Code   RO          115    .text               mc_w.l(strncmp.o)
+    0x08000172   0x0000014e   Code   RO          117    .text               mf_w.l(dadd.o)
+    0x080002c0   0x000000e4   Code   RO          119    .text               mf_w.l(dmul.o)
+    0x080003a4   0x000000de   Code   RO          121    .text               mf_w.l(ddiv.o)
+    0x08000482   0x00000036   Code   RO          123    .text               mf_w.l(dcmple.o)
+    0x080004b8   0x00000036   Code   RO          125    .text               mf_w.l(dcmplt.o)
+    0x080004ee   0x00000036   Code   RO          127    .text               mf_w.l(dcmpge.o)
+    0x08000524   0x00000036   Code   RO          129    .text               mf_w.l(dcmpgt.o)
+    0x0800055a   0x00000022   Code   RO          131    .text               mf_w.l(dflti.o)
+    0x0800057c   0x0000001a   Code   RO          133    .text               mf_w.l(dfltui.o)
+    0x08000596   0x0000003e   Code   RO          135    .text               mf_w.l(dfixi.o)
+    0x080005d4   0x0000001e   Code   RO          182    .text               mc_w.l(llshl.o)
+    0x080005f2   0x00000020   Code   RO          184    .text               mc_w.l(llushr.o)
+    0x08000612   0x00000024   Code   RO          186    .text               mc_w.l(llsshr.o)
+    0x08000636   0x00000000   Code   RO          195    .text               mc_w.l(iusefp.o)
+    0x08000636   0x000000ba   Code   RO          196    .text               mf_w.l(depilogue.o)
+    0x080006f0   0x000000a2   Code   RO          198    .text               mf_w.l(dsqrt.o)
+    0x08000792   0x00000002   PAD
+    0x08000794   0x00000030   Code   RO          200    .text               mf_w.l(cdcmple.o)
+    0x080007c4   0x00000030   Code   RO          206    .text               mc_w.l(init.o)
+    0x080007f4   0x0000002e   Code   RO          208    .text               mf_w.l(dscalb.o)
+    0x08000822   0x00000004   Code   RO           20  * .text.Reset         main.o
+    0x08000826   0x00000014   Code   RO           12    .text.arrival       main.o
+    0x0800083a   0x00000002   PAD
+    0x0800083c   0x00000048   Code   RO           36    .text.bit           main.o
+    0x08000884   0x00000148   Code   RO            4    .text.coord         main.o
+    0x080009cc   0x000000ce   Code   RO           26    .text.flush         main.o
+    0x08000a9a   0x0000009c   Code   RO           14    .text.fuse          main.o
+    0x08000b36   0x00000002   PAD
+    0x08000b38   0x0000038a   Code   RO           28    .text.gps           main.o
+    0x08000ec2   0x00000002   PAD
+    0x08000ec4   0x00000084   Code   RO           24    .text.label         main.o
+    0x08000f48   0x0000006a   Code   RO           44    .text.line          main.o
+    0x08000fb2   0x00000002   PAD
+    0x08000fb4   0x00001140   Code   RO           22    .text.main          main.o
+    0x080020f4   0x00000264   Code   RO           10    .text.navigate      main.o
+    0x08002358   0x00000086   Code   RO           40    .text.num           main.o
+    0x080023de   0x00000002   PAD
+    0x080023e0   0x0000008e   Code   RO           38    .text.rd            main.o
+    0x0800246e   0x00000002   PAD
+    0x08002470   0x00000160   Code   RO            2    .text.rmc           main.o
+    0x080025d0   0x0000009c   Code   RO           42    .text.save          main.o
+    0x0800266c   0x00000038   Code   RO            6    .text.sector        main.o
+    0x080026a4   0x00000020   Code   RO           34    .text.send          main.o
+    0x080026c4   0x0000004a   Code   RO           32    .text.start         main.o
+    0x0800270e   0x00000010   Code   RO           16    .text.tick          main.o
+    0x0800271e   0x0000004a   Code   RO           18    .text.uart          main.o
+    0x08002768   0x00000054   Code   RO           30    .text.wr            main.o
+    0x080027bc   0x00000080   Code   RO            8    .text.wrap          main.o
+    0x0800283c   0x00000028   Code   RO          202    i.__ARM_fpclassify  m_ws.l(fpclassify.o)
+    0x08002864   0x00000388   Code   RO          160    i.__ieee754_rem_pio2  m_ws.l(rred.o)
+    0x08002bec   0x000000fc   Code   RO          142    i.__kernel_cos      m_ws.l(cos_i.o)
+    0x08002ce8   0x000000aa   Code   RO          204    i.__kernel_poly     m_ws.l(poly.o)
+    0x08002d92   0x00000002   PAD
+    0x08002d94   0x000000ec   Code   RO          165    i.__kernel_sin      m_ws.l(sin_i.o)
+    0x08002e80   0x00000006   Code   RO          146    i.__mathlib_dbl_infnan  m_ws.l(dunder.o)
+    0x08002e86   0x00000004   Code   RO          147    i.__mathlib_dbl_infnan2  m_ws.l(dunder.o)
+    0x08002e8a   0x0000000c   Code   RO          148    i.__mathlib_dbl_invalid  m_ws.l(dunder.o)
+    0x08002e96   0x00000002   PAD
+    0x08002e98   0x00000010   Code   RO          151    i.__mathlib_dbl_underflow  m_ws.l(dunder.o)
+    0x08002ea8   0x0000000e   Code   RO          212    i.__scatterload_copy  mc_w.l(handlers.o)
+    0x08002eb6   0x00000002   Code   RO          213    i.__scatterload_null  mc_w.l(handlers.o)
+    0x08002eb8   0x0000000e   Code   RO          214    i.__scatterload_zeroinit  mc_w.l(handlers.o)
+    0x08002ec6   0x00000002   PAD
+    0x08002ec8   0x0000000c   Code   RO          190    i.__set_errno       mc_w.l(errno.o)
+    0x08002ed4   0x00000220   Code   RO          138    i.atan              m_ws.l(atan.o)
+    0x080030f4   0x0000019c   Code   RO           89    i.atan2             m_ws.l(atan2.o)
+    0x08003290   0x0000009c   Code   RO           93    i.cos               m_ws.l(cos.o)
+    0x0800332c   0x000000a0   Code   RO           97    i.sin               m_ws.l(sin.o)
+    0x080033cc   0x0000004c   Code   RO          101    i.sqrt              m_ws.l(sqrt.o)
+    0x08003418   0x00000098   Data   RO          139    .constdata          m_ws.l(atan.o)
+    0x080034b0   0x00000030   Data   RO          143    .constdata          m_ws.l(cos_i.o)
+    0x080034e0   0x00000008   Data   RO          159    .constdata          m_ws.l(qnan.o)
+    0x080034e8   0x000000cc   Data   RO          162    .constdata          m_ws.l(rred.o)
+    0x080035b4   0x00000004   PAD
+    0x080035b8   0x00000028   Data   RO          166    .constdata          m_ws.l(sin_i.o)
+    0x080035e0   0x00000020   Data   RO           85    .rodata.cst32       main.o
+    0x08003600   0x000000c3   Data   RO           60    .rodata.label.f     main.o
+    0x080036c3   0x000000cb   Data   RO           63    .rodata.str1.1      main.o
+    0x0800378e   0x00000002   PAD
+    0x08003790   0x00000020   Data   RO          211    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_RAM (Base: 0x20000000, Size: 0x00000748, Max: 0x00004000, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x00000004   Data   RW          191    .data               mc_w.l(errno.o)
+    0x20000004   0x00000009   Data   RW           66    .data.utc           main.o
+    0x2000000d   0x00000003   PAD
+    0x20000010   0x00000008   Zero   RW           72    .bss.accept.candidate  main.o
+    0x20000018   0x00000001   Zero   RW           73    .bss.accept.pending  main.o
+    0x20000019   0x00000003   PAD
+    0x2000001c   0x00000004   Zero   RW           74    .bss.accept.when    main.o
+    0x20000020   0x00000004   Zero   RW           56    .bss.alarmTime      main.o
+    0x20000024   0x00000004   PAD
+    0x20000028   0x00000008   Zero   RW           68    .bss.anchor         main.o
+    0x20000030   0x00000004   Zero   RW           54    .bss.arrived        main.o
+    0x20000034   0x00000004   Zero   RW           70    .bss.az             main.o
+    0x20000038   0x00000008   Zero   RW           62    .bss.bias           main.o
+    0x20000040   0x00000400   Zero   RW           61    .bss.buf            main.o
+    0x20000440   0x00000001   Zero   RW           58    .bss.cal            main.o
+    0x20000441   0x00000003   PAD
+    0x20000444   0x00000028   Zero   RW           51    .bss.cfg            main.o
+    0x2000046c   0x00000004   Zero   RW           71    .bss.dist           main.o
+    0x20000470   0x00000004   Zero   RW           80    .bss.err            main.o
+    0x20000474   0x00000004   Zero   RW           69    .bss.fixTime        main.o
+    0x20000478   0x00000004   Zero   RW           65    .bss.gps.k          main.o
+    0x2000047c   0x00000078   Zero   RW           64    .bss.gps.s          main.o
+    0x200004f4   0x00000004   Zero   RW           47    .bss.head           main.o
+    0x200004f8   0x00000008   Zero   RW           67    .bss.here           main.o
+    0x20000500   0x00000004   Zero   RW           82    .bss.imuok          main.o
+    0x20000504   0x00000004   Zero   RW           77    .bss.leftX          main.o
+    0x20000508   0x00000004   Zero   RW           76    .bss.leftY          main.o
+    0x2000050c   0x00000004   Zero   RW           83    .bss.magTime        main.o
+    0x20000510   0x00000001   Zero   RW           75    .bss.magok          main.o
+    0x20000511   0x00000003   PAD
+    0x20000514   0x00000004   Zero   RW           53    .bss.moveTime       main.o
+    0x20000518   0x00000004   Zero   RW           57    .bss.moving         main.o
+    0x2000051c   0x00000004   Zero   RW           46    .bss.ms             main.o
+    0x20000520   0x00000001   Zero   RW           59    .bss.oledAddr       main.o
+    0x20000521   0x00000003   PAD
+    0x20000524   0x00000004   Zero   RW           52    .bss.page           main.o
+    0x20000528   0x00000004   Zero   RW           79    .bss.rightX         main.o
+    0x2000052c   0x00000004   Zero   RW           78    .bss.rightY         main.o
+    0x20000530   0x00000200   Zero   RW           49    .bss.rx             main.o
+    0x20000730   0x00000004   Zero   RW           81    .bss.sample.last    main.o
+    0x20000734   0x00000004   Zero   RW           48    .bss.tail           main.o
+    0x20000738   0x00000001   Zero   RW           55    .bss.valid          main.o
+    0x20000739   0x00000007   PAD
+    0x20000740   0x00000008   Zero   RW           84    .bss.yaw            main.o
+

@@ -1,0 +1,32 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+1 / 51 
+Our aim is to provide customers with timely and comprehensive service. For any 
+assistance, please contact our company headquarters: 
+Quectel Wireless Solutions Co., Ltd.  
+Building 5, Shanghai Business Park Phase III (Area B), No.1016 Tianlin Road, Minhang District, 
+Shanghai, China 200233 
+Tel: +86 21 5108 6236 
+Email: info@quectel.com 
+Or our local office. For more information, please visit: 
+http://www.quectel.com/support/sales.htm  
+For technical support, or to report documentation errors, please visit: 
+http://www.quectel.com/support/technical.htm 
+Or email to: support@quectel.com 
+GENERAL NOTES 
+QUECTEL OFFERS THE INFORMATION AS A SERVICE TO ITS CUSTOMERS. THE INFORMATION 
+PROVIDED IS BASED UPON CUSTOMERS’ REQUIREMENTS. QUECTEL MAKES EVERY EFFORT 
+TO ENSURE THE QUALITY OF THE INFORMATION IT MAKES AVAILABLE. QUECTEL DOES NOT 
+MAKE ANY WARRANTY AS TO THE INFORMATION CONTAINED HEREIN, AND DOES NOT ACCEPT 
+ANY LIABILITY FOR ANY INJURY, LOSS OR DAMAGE OF ANY KIND INCURRED BY USE OF OR 
+RELIANCE UPON THE INFORMATION. ALL INFORMATION SUPPLIED HEREIN IS SUBJECT TO 
+CHANGE WITHOUT PRIOR NOTICE.  
+COPYRIGHT 
+THE INFORMATION CONTAINED HERE IS PROPRIETARY TECHNICAL INFORMATION OF 
+QUECTEL WIRELESS SOLUTIONS CO., LTD. TRANSMITTING, REPRODUCTION, DISSEMINATION 
+AND EDITING OF THIS DOCUMENT AS WELL AS UTILIZATION OF THE CONTENT WITHOUT 
+PERMISSION ARE FORBIDDEN. OFFENDERS WILL BE HELD LIABLE FOR PAYMENT OF 
+DAMAGES. ALL RIGHTS ARE RESERVED IN THE EVENT OF A PATENT GRANT OR 
+REGISTRATION OF A UTILITY MODEL OR DESIGN.  
+Copyright © Quectel Wireless Solutions Co., Ltd. 2020. All rights reserved. 

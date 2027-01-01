@@ -1,0 +1,86 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+9 / 51 
+2.2. Key Features 
+Table 1: Key Features 
+Features 
+Implementation 
+GNSS 
+
+GPS + GLONASS
+Power Supply 
+
+Supply voltage: 2.8 V to 4.3 V, typ. 3.3 V
+Power Consumption
+
+Acquisition: 26 mA @ VCC = V_BCKP = 3.3 V (GPS)
+
+Tracking: 22 mA @ VCC = V_BCKP = 3.3 V (GPS)
+
+Acquisition: 30 mA @ VCC = V_BCKP = 3.3 V (GPS+GLONASS)
+
+Tracking: 26 mA @ VCC = V_BCKP = 3.3 V (GPS+GLONASS)
+
+Standby: 1 mA @ VCC = V_BCKP = 3.3 V
+
+Backup: 7 µA @ V_BCKP = 3.3 V
+Receiver Type
+
+GPS L1 1575.42 MHz C/A Code
+
+GLONASS L1 1598.0625–1605.375 MHz C/A Code
+Sensitivity 
+
+Acquisition: –149 dBm
+
+Re-acquisition: –161 dBm
+
+Tracking: –167 dBm
+TTFF (EASY enabled) 
+
+Cold start: typ. 15 s @ –130 dBm
+
+Warm start: typ. 5 s @ –130 dBm
+
+Hot start: typ. 1 s @ –130 dBm
+TTFF (EASY disabled) 
+
+Cold start (Autonomous): typ. 35 s @ –130 dBm
+
+Warm start (Autonomous): typ. 30 s @ –130 dBm
+
+Hot start (Autonomous): typ. 1 s @ –130 dBm
+Horizontal Position 
+Accuracy (Autonomous) 
+
+< 2.5 m CEP @ –130 dBm
+Max Update Rate 
+
+Up to 10 Hz, 1 Hz by default
+Accuracy of 1PPS Signal 
+
+Typical accuracy: ±10 ns
+
+Time pulse width 100 ms
+Velocity Accuracy 
+
+Without aid: 0.1 m/s
+Acceleration Accuracy 
+
+Without aid: 0.1 m/s² 
+Dynamic Performance 
+
+Maximum altitude: 18,000 m
+
+Maximum velocity: 515 m/s
+
+Acceleration: 4 G
+UART Port 
+
+UART Port: TXD1 and RXD1
+
+Supports baud rate from 4800 bps to 115200 bps, where the default
+setting is 9600 bps.
+
+UART port is used for NMEA output, MTK proprietary commands

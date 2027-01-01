@@ -1,0 +1,101 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+13 / 51 
+3.2. Pin Definition 
+Table 3: Pin Description 
+Power Supply 
+Pin Name
+Pin No. I/O
+Description
+DC Characteristics
+Comment
+VCC
+4 
+I
+Main power 
+supply
+Vmax = 4.3 V
+Vmin = 2.8 V
+Vnom = 3.3 V
+Supply current no less than 
+100 mA.
+V_BCKP
+5
+I 
+Backup power 
+supply
+Vmax = 4.3 V
+Vmin = 2 V
+Vnom = 3.3 V
+Supply power for RTC 
+domain. The V_BCKP pin 
+can be directly powered by 
+battery or connected to VCC.
+Reset 
+Pin Name
+Pin No. I/O
+Description
+DC Characteristics
+Comment
+RESET
+10
+I
+System reset
+VILmin = –0.3 V
+VILmax = 0.7 V
+VIHmin = 2.1 V
+VIHmax = 3.1 V
+Low level active. If unused, 
+keep this pin open or connect 
+it to VCC. 
+UART Port 
+Pin Name
+Pin No.
+I/O
+Description
+DC Characteristics
+Comment
+RXD1
+1
+I
+Receive data
+VILmin = –0.3 V
+VILmax = 0.7 V
+VIHmin = 2.1 V
+VIHmax = 3.1 V
+TXD1 
+2 
+O 
+Transmit data 
+VOLmax = 0.42 V 
+VOHmin = 2.4 V 
+VOHnom = 2.8 V 
+RF Interface 
+Pin Name 
+Pin No. 
+I/O 
+Description 
+DC Characteristics 
+Comment 
+EX_ANT 
+11 
+I 
+External active 
+antenna RF input 
+Characteristic 
+impedance of 50 Ω 
+If unused, keep this pin open. 
+Other Interfaces 
+Pin Name 
+Pin No. 
+I/O 
+Description 
+DC Characteristics 
+Comment 
+1PPS 
+6 
+O 
+One pulse per 
+VOLmax = 0.42 V 
+Synchronized at rising edge, 

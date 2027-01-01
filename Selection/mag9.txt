@@ -1,0 +1,135 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 9 of 20 
+ 
+Formal release date: 4/3/2019 
+ 
+ABSOLUTE MAXIMUM RATINGS* 
+Supply Voltage -0.5 to +3.6V 
+Storage Temperature -55C to +125C 
+Maximum Exposed Field 10000 G 
+*Note: Stresses above those listed under Absolute Maximum 
+Ratings may cause permanent damage to the device.  This is 
+a stress rating only; the functional operation of the device at 
+these or any other conditions above those indicated in the 
+operational sections of this specification is not implied.  
+Exposure to absolute maximum rating conditions for 
+extended periods may affect the device’s reliability. 
+Pin Description: LGA Package 
+All parts are shipped in tape and reel packaging with 
+5000pcs per 13” reel. 
+Caution:  
+This is an Electro-Static Discharge (ESD) sensitive 
+device. 
+ 
+Ordering Guide: 
+ 
+ 
+Marking illustration: 
+ 
+ 
+ 
+Note: Coordinates shown above indicate polarity after 
+a SET operation. 
+ 
+The black dot on top-right marks the location of pin one 
+(1). The 1st line represents the device’s Name. The 2nd 
+line represents the device’s Lot Number. 
+ 
+ 
+Pin 
+Name 
+Description 
+I/O 
+1 
+SCL/SPI_SCK 
+Serial Clock Line for 
+I2C/SPI bus 
+I 
+2 
+VDD 
+Power Supply 
+P 
+3 
+NC 
+Not Connected 
+NC 
+4 
+SPI_CS 
+Chip Select line for 
+SPI (active low). Tie 
+to VDDIO for I²C  
+Interface 
+I 
+5 
+SPI_SDO 
+SPI Serial Data Out 
+O 
+6 
+NC 
+Not Connected 
+NC 
+7 
+NC 
+Not Connected 
+NC 
+8 
+NC 
+Not Connected 
+NC 
+9 
+GND 
+Connect to Ground 
+P 
+10 
+CAP 
+Connect a 10uF 
+capacitor for 
+SET/RESET 
+P 
+11 
+GND 
+Connect to Ground 
+P 
+12 
+NC 
+Not Connected 
+NC 
+13 
+VDDIO 
+Power supply for I2C 
+and INT 
+P 
+14 
+NC 
+Not Connected 
+NC 
+15 
+INT 
+Interrupt Output  
+O 
+16 
+SDA/SPI_SDI 
+Serial Data Line for 
+I2C/SPI bus 
+I/O 
+MMC5983MA 
+Package type:  
+Code 
+Type 
+A 
+LGA16 
+RoHS compliant 
+ 
+Performance Grade:  
+Code 
+Performance Grade 
+M 
+Industrial Grade 
+ 
+I2C address 
+Code 
+7bits address 
+3 
+0110000 
+ 

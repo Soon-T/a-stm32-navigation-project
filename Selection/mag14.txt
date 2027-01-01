@@ -1,0 +1,172 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 14 of 20  
+Formal release date: 4/3/2019 
+ 
+Zout0, Zout1, XYZout2 
+Zout0 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 04H 
+Zout[17:10] 
+Mode 
+R 
+ 
+Zout1 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 05H 
+Zout[9:2] 
+Mode 
+R 
+ 
+ 
+XYZout2 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 06H 
+Xout[1:0] 
+Yout[1:0] 
+Zout[1:0] 
+0 
+0 
+Mode 
+R 
+ 
+Z-axis output, unsigned format.  
+Z-axis output 
+Data 
+16bits operation mode 
+Zout[17:2] 
+18bits operation mode 
+Zout[17:0] 
+ 
+Tout 
+Tout 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 07H 
+Tout[7:0] 
+Mode 
+R 
+ 
+Temperature output, unsigned format. The range is -75~125°C, about 0.8°C/LSB, 00000000 stands for -75°C 
+Status 
+Device Status 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 08H 
+Reserved 
+OTP_Re
+ad_Done 
+Reserved 
+Meas_T_
+Done 
+Meas_M
+_ Done 
+Reset Value 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+Mode 
+R/W 
+ 
+Bit Name 
+Description 
+Meas_M_Done 
+Indicates a measurement event of magnetic field is completed.  This bit should be checked before 
+reading the output. When the new measurement command is occurred, this bit turns to “0”. When 
+the measurement is finished, this bit will remain “1” till next measurement. Writing 1 into this bit 
+will clear the corresponding interrupt. 
+Meas_T_Done 
+Indicates a measurement event of temperature is completed. When the new measurement 
+command is occurred, this bit turns to “0”. When the measurement is finished, this bit will remain 
+“1” till next measurement. Writing 1 into this bit will clear the corresponding interrupt. 
+OTP_Rd_Done 
+Indicates the chip was able to successfully read its memory. 
+Internal Control 0 
+Control 
+Register 0 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 09H 
+Reserved 
+OTP 
+Read 
+Auto_SR
+_en 
+Reset 
+Set 
+INT_mea
+s_done_
+en 
+TM_T 
+TM_M 
+Reset Value 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+Mode 
+W 
+W 
+W 
+W 
+W 
+W 
+W 
+W 
+ 
+Bit Name 
+Description  
+TM_M 
+Take magnetic field measurement, set ‘1’ will initiate measurement. This bit will be automatically 
+reset to 0 at the end of each measurement. 
+TM_T 
+Take Temperature measurement, set ‘1’ will initiate measurement. This bit will be automatically 
+reset to 0 at the end of each measurement. This bit and TM_M cannot be high at the same time. 

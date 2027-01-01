@@ -1,0 +1,45 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+20 / 51 
+The format of the command which enables the module to enter periodic mode is as follows: 
+Table 6: PMTK Command Format 
+Example 
+$PMTK225,1,3000,12000,18000,72000*16<CR><LF> 
+$PMTK225,2,3000,12000,18000,72000*15<CR><LF> 
+Sending “$PMTK225,0*2B” in any time will make the module enter full on mode from periodic standby 
+mode. 
+Pulling FORCE_ON high and sending “$PMTK225,0*2B” immediately will make the module enter full on 
+mode from periodic backup mode. 
+Sending “$PMTK225,0*2B” in Run_time or 2nd_run_time will also make the module enter full on mode 
+from periodic backup mode, but it is hard to operate and not recommended.  
+Before entering periodic backup mode, please ensure FORCE_ON pin is open or low, and power supply 
+for V_BCKP is alive. 
+Format:  
+$PMTK225,<Type>,<Run_time>,<Sleep_time>,<2nd_run_time>,<2nd_sleep_time>*<checksum><
+CR><LF> 
+Parameter 
+Format 
+Description 
+Type 
+Decimal
+Type=1 for periodic backup mode
+Type=2 for periodic standby mode
+Run_time 
+Decimal
+Full on mode period (ms)
+Sleep_time 
+Decimal
+Standby/Backup mode period (ms)
+2nd_run_time 
+Decimal
+Full on mode period (ms) for extended acquisition in case 
+module’s acquisition fails during the Run_time 
+2nd_sleep_time 
+Decimal
+Standby/Backup mode period (ms) for extended sleep in 
+case module’s acquisition fails during the Run_time
+Checksum 
+Hexadecimal
+Hexadecimal checksum
+NOTE 

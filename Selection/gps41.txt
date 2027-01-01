@@ -1,0 +1,17 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+40 / 51 
+
+Unless there is a galvanic coupling between the local GND and the PCB GND, the first point of
+contact shall always be between the local GND and PCB GND when handling the PCB.
+
+Before mounting the RF_IN pad, please make sure the GND of the module has been connected.
+
+Do not contact any charged capacitors or materials which can easily develop or store charges (such
+as patch antenna, coax cable, soldering iron) when handling with the RF_IN pad.
+
+To prevent electrostatic discharge from the RF input, please do not touch any exposed area of the
+mounted patch antenna.
+
+Be sure to use an ESD safe soldering iron (tip) when soldering the RF_IN pin.

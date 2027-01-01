@@ -1,0 +1,31 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+8 / 51 
+2 Description
+2.1. General Description 
+L86 GNSS module equipped with an embedded patch antenna (18.4 mm × 18.4 mm × 4 mm) and LNA 
+brings high performance of MTK positioning engine to the industrial applications. With a small-footprint 
+leadless package, the L86 GPS module makes it possible to implement the top level of sensitivity, 
+accuracy and TTFF in the industry with the minimum power consumption. An embedded flash memory 
+can be used to store useful navigation data and perform updates in the future. 
+The L86 module is integrated with advanced features such as EASY, AIC, LOCUS, AlwaysLocateTM and 
+Antenna Supervisor. These features can help shorten TTFF, improve sensitivity, reduce power 
+consumption and detect antenna status in GNSS system. The module supports various positioning, 
+navigation and industrial applications such as autonomous GPS, GLONASS, SBAS (including WAAS, 
+EGNOS, MSAS, and GAGAN), QZSS, and AGPS. 
+By using the L86 module equipped with the embedded patch antenna and LNA, the design of the device 
+can be simplified and the costs of the device can be reduced. Moreover, in addition to an automatic 
+antenna switching function with which switching between an external active antenna and the internal 
+patch antenna can be implemented, the L86 module also supports external active antenna detection and 
+short circuit protection. The detection result and notification of different external active antenna statuses 
+will be included in the NMEA message consisting of external active antenna connection, open circuit for 
+antenna and antenna short-circuit. In this way, a host can query the external active antenna status in a 
+timely and convenient manner. 
+As the key feature of the L86 module, the EASY technology is one type of AGPS. Being capable of 
+obtaining and processing all internal aiding information such as GPS time, Ephemeris and Last Position, 
+the GNSS module provides a very short TTFF at a hot or warm start. 
+The L86 module is an SMD type module with a compact 18.4 mm × 18.4 mm × 6.95 mm form factor. The 
+module can be built in applications by using the 12 pins at 2.54 mm pitch spacing. The L86 module 
+provides necessary hardware interfaces for connections to the main PCB.  
+The module is fully compliant to EU RoHS regulations. 

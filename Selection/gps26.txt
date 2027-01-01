@@ -1,0 +1,98 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+25 / 51 
+This UART port has the following features: 
+
+UART port can be used for firmware upgrade, NMEA output and PMTK proprietary commands input.
+
+The default output NMEA type setting is RMC, VTG, GGA, GSA, GSV, GLL and GPTXT (MTK
+proprietary protocol).
+
+UART port supports the following data rates:
+4800 bps, 9600 bps, 14400 bps, 19200 bps, 38400 bps, 57600 bps, 115200 bps.
+The default setting is 9600 bps, 8 bits, no parity bit, 1 stop bit.
+
+Hardware flow control and synchronous operation are not supported.
+The UART port does not support the RS-232 level but only CMOS level. If the module’s UART port is 
+connected to the UART port of a computer, it is necessary to add a level shift circuit between the module 
+and the computer. Please refer to the following figure. 
+TXD1
+RXD1
+Module
+C1+
+C1-
+C2-
+C2+
+T1IN
+T2IN
+T3IN
+T4IN
+T5IN
+/R1OUT
+R3OUT
+R2OUT
+R1OUT
+ONLINE
+3.3V
+/STATUS
+R1IN
+R2IN
+R3IN
+T1OUT
+T3OUT
+T2OUT
+T4OUT
+VCC
+V-
+GND
+V+
+/SHUTDOWN
+T5OUT
+3.3V
+SP3238
+To PC serial port
+GND
+28
+25
+1
+3
+24
+23
+22
+19
+17
+16
+21
+20
+18
+13
+27
+2
+26
+4
+10
+6
+7
+5
+12
+11
+9
+8
+14
+15
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Figure 13: RS-232 Level Shift Circuit 
+As GNSS module outputs more data than a single GPS system. The default output NMEA types running 
+in 4800 bps baud rate and 1 Hz update rate will lose data. The solution to this issue in 4800 bps baud rate 
+and 1 Hz update rate is to decrease the output NMEA types. 9600 bps baud rate is enough to transmit 
+GNSS NMEA in default settings and it is thus recommended. 
+NOTE 

@@ -1,0 +1,35 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+18 / 51 
+The specific operation steps of entering backup mode in the second way are as follows: 
+1.
+Supply power to the VCC pin later than the V_BCKP pin, where the module is working normally.
+2.
+Cut off the power supply for the VCC pin, so that the module enters backup mode, where the current
+measured at V_BCKP pin is the current in backup mode.
+The typical current value in the backup mode is 7 µA. If customers directly supply power to the V_BCKP 
+pin in the shutdown state without performing the foregoing steps, the module will enter an unstable state 
+and the current will exceed the nominal value. 
+The following timing diagram indicates that the module enters backup mode after being powered on. 
+V_BCKP
+Enter Backup mode
+VCC
+Exit Backup mode
+≥0 ms
+Mode
+Status
+RUNNING
+OFF
+RUNNING
+BACKUP
+Figure 4: Backup Mode Sequence Diagram 
+  
+1.
+Keep FORCE_ON pin open or low before the module enters backup mode. Otherwise, the backup
+mode will be unavailable.
+2.
+The two different methods of entering the backup mode have great impact on current consumption.
+Because the antenna supervisor circuit is powered by VCC, the current consumption in the method of
+sending commands is larger than that in the method of cutting off VCC and keeping V_BCKP alive.
+NOTES 

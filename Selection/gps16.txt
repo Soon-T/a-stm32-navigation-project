@@ -1,0 +1,46 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+15 / 51 
+PMU
+VCC
+V_BCKP
+FORCE_ON
+RTC
+ARM
+Logic 
+circuit
+RTC 
+power
+Figure 3: Internal Power Construction 
+1.
+VCC does not supply power for RTC domain in L86 module, so the V_BCKP pin must be powered
+externally. Furthermore, it is strongly recommended to power V_BCKP through a backup battery,
+which can ensure L86 module supports EASY technology and improves TTFF after next restart.
+2.
+Please choose one voltage source without built-in output high speed discharge function, and confirm
+the voltage drop down curve to keep long output voltage drop down period. Meanwhile, make sure the
+output voltage drop time is greater than 100 ms (from 2.7 V to 0.5 V).
+3.
+It’s strongly recommended to use external LDOs without output discharge function to keep long output
+voltage drop-down period.
+4.
+Please refer to document [3] for more details of GNSS module power supply.
+3.4. Operating Modes 
+The table below briefly illustrates the relationship among different operating modes of L86 module. 
+Table 4: Module State Switch 
+Current Mode 
+Next Mode 
+Backup 
+Standby 
+Full on 
+Periodic 
+AlwaysLocateTM 
+Backup 
+N/A 
+N/A 
+Refer to  
+Chapter 3.4.3 
+N/A 
+N/A 
+NOTES 

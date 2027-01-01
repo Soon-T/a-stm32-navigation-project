@@ -1,0 +1,27 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+23 / 51 
+3.5. Power on 
+Power is supplied to the V_BCKP pin and the VCC pin in sequence to power on the L86 module. After 
+being powered on, the module outputs the NMEA message through the serial port. The power-on 
+sequence diagram is shown below. 
+V_BCKP
+Module 
+Status
+RUNNING
+OFF
+VCC
+  0 ms
+BOOTING
+Figure 9: Power-on Timing 
+3.6. Reset 
+L86 module can be restarted by driving the RESET pin to a low level voltage for a certain time and then 
+releasing it. This operation will reset the digital part of the GNSS receiver. It should be noted that 
+non-volatile backup RAM is not cleared after resetting and therefore short TTFF is possible. An OC driver 
+circuit shown below is recommended to control the RESET pin. 
+4.7 K
+47 K
+RESET
+Input pulse
+Figure 10: Reference Reset Circuit Using OC Circuit 

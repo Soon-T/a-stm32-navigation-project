@@ -1,0 +1,44 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 7 of 20 
+ 
+Formal release date: 4/3/2019 
+SPI Write 
+ 
+ 
+ 
+ 
+ 
+ 
+The SPI Write command is performed with 16 clocks pulses. Multiple byte write command is performed adding blocks 
+of 8 clocks pulses at the previous one. 
+ 
+bit 0: WRITE bit. The value is 0. 
+bit 1: don’t care  
+bit 2 -7: address AD(5:0). This is the address field of the indexed register. 
+bit 8-15: data DI(7:0) (write mode). This is the data that will be written inside the device (MSB first).  
+bit 16-... : data DI(...-8). Further data in multiple byte writing. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

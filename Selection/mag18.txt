@@ -1,0 +1,107 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 18 of 20  
+Formal release date: 4/3/2019 
+EXAMPLE OF SET 
+1st cycle: A START condition is established by the 
+Master Device followed by a call to the slave address 
+[0110000] with the eighth bit held low to indicate a 
+WRITE request.  
+2nd cycle: After an acknowledge signal is received by 
+the Master device (The MEMSIC device pulls the SDA 
+line low during the 9th SCL pulse), the Master device 
+sends [00001001] as the target address (Internal 
+Control Register 0). The MEMSIC device should 
+acknowledge receipt of the address (9th SCL pulse).  
+3rd cycle: The Master device writes to the MEMSIC 
+device’s Internal Control 0 register the code [00001000] 
+(SET bit) to initiate a SET action. The MEMSIC device 
+should send an Acknowledge. 
+EXAMPLE OF RESET  
+1st cycle: A START condition is established by the 
+Master device followed by a call to the slave address 
+[0110000] with the eighth bit held low to indicate a 
+WRITE request  
+2nd cycle: After an acknowledge signal is received by 
+the Master device (The MEMSIC device pulls the SDA 
+line low during the 9th SCL pulse), the Master device 
+sends [00001001] as the target address (Internal 
+Control Register 0). The MEMSIC device should 
+acknowledge receipt of the address (9th SCL pulse).  
+3rd cycle: The Master device writes to the MEMSIC 
+device’s Internal Control 0 register the code [00010000] 
+(RESET bit) to initiate a RESET action. The MEMSIC 
+device should send an Acknowledge. 
+At this point, the MEMSIC AMR sensors have been 
+conditioned for optimum performance and data 
+measurements can commence. 
+Note: The RESET action can be skipped for most 
+applications 
+ 
+USING SET AND RESET TO REMOVE BRIDGE 
+OFFSET 
+The integrated SET and RESET functions of the 
+MMC5893VA enables the user to remove the error 
+associated with bridge Offset change as a function of 
+temperature, thereby enabling more precise heading 
+measurements over a wider temperature than 
+competitive technologies. The SET and RESET 
+functions effectively alternately flip the magnetic 
+sensing polarity of the sensing elements of the device.  
+1) 
+The most accurate magnetic field measurements 
+can be obtained by using the protocol described 
+as follows: Perform SET. This sets the internal 
+magnetization of the sensing resistors in the 
+direction of the SET field. 
+2) 
+Perform MEASUREMENT.  This measurement 
+will contain not only the sensors response to the 
+external magnetic field, H, but also the Offset; in 
+other words,  
+Output1 = +H + Offset. 
+3) 
+Perform 
+RESET. 
+This 
+resets 
+the 
+internal 
+magnetization of the sensing resistors in the 
+direction of the RESET field, which is opposite to 
+the SET field (180o opposed). 
+4) 
+Perform MEASUREMENT.  This measurement 
+will contain both the sensors response to the 
+external field and also the Offset.  In other words,  
+Output2 = -H + Offset. 
+5) 
+Finally, calculate H by subtracting the two 
+measurements and dividing by 2. This procedure 
+effectively 
+eliminates 
+the 
+Offset 
+from 
+the 
+measurement and therefore any changes in the 
+Offset over temperature. 
+Note: To calculate and store the offset; add the two 
+measurements and divide by 2. This calculated offset 
+value 
+can 
+be 
+subtracted 
+from 
+subsequent 
+measurements to obtain H directly from each 
+measurement. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

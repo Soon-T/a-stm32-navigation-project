@@ -1,0 +1,51 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 5 of 20 
+ 
+Formal release date: 4/3/2019 
+SPI Read and Write protocol 
+ 
+ 
+ 
+CS (SPI_CS) is the serial port enable and it is controlled by the SPI master. It goes low at the start of the 
+transmission and goes back high at the end.  
+SCK (SPI_SCK) is the serial port clock and it is controlled by the SPI master. It is stopped high when CS is high (no 
+transmission). 
+SDI (SPI_SDI) and SDO (SPI_SDO) are respectively the serial port data input and output. Those lines are driven at 
+the falling edge of SCK and should be captured at the rising edge of SCK. 
+ 
+Both the Read Register and Write Register commands are completed in 16 clocks pulses or in multiple of 8 in case 
+of multiple byte read/write. Bit duration is the time between two falling edges of SCK. The first bit (bit 0) starts at the 
+first falling edge of SCK after the falling edge of CS while the last bit (bit 15, bit 23, ...) starts at the last falling edge 
+of SCK (SPI_CS) just before the rising edge of CS. 
+ 
+bit 0: RW bit. When 0, the data DI(7:0) is written into the device. When 1, the data DO(7:0) from the device is read. 
+In latter case, the chip will drive SDO at the start of bit 8. 
+ 
+bit 1: Don’t care. 
+ 
+bit 2-7: Address AD(5:0). This is the address field of the indexed register. 
+ 
+bit 8-15: Data DI(7:0) (write mode). This is the data that will be written into the device (MSB first) (MSB first). bit 8-
+15: data DO(7:0) (read mode). This is the data that will be read from the device (MSB first). 
+ 
+In multiple read/write commands further blocks of 8 clock periods will be added.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

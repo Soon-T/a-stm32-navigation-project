@@ -1,0 +1,78 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+38 / 51 
+5.2. Operating Conditions 
+Table 12: Power Supply Ratings 
+1.
+The parameter IVCCP can be used to determine the maximum current capability of power supply.
+2.
+Operation beyond the "Operating Conditions" is not recommended and extended exposure beyond
+the "Operating Conditions" may affect the device’s reliability.
+5.3. Current Consumption 
+The values for current consumption are shown in the following table. 
+Table 13: Current Consumption 
+Parameter 
+Description 
+Conditions 
+Min. 
+Typ. 
+Max. 
+Unit 
+VCC
+Supply voltage
+Voltage must stay within 
+the min/max values, 
+including voltage drop, 
+ripple, and spikes.
+2.8 
+3.3 
+4.3
+V
+IVCCP 
+Peak supply current
+VCC = 3.3 V
+100 
+mA 
+V_BCKP 
+Backup voltage supply 
+2 
+3.3 
+4.3 
+V 
+TOPR 
+Normal operating 
+temperature 
+–40
+25 
+85 
+°C 
+Parameter 
+Conditions 
+Min. 
+Typ. 
+Max. 
+Unit 
+IVCC @ Acquisition 
+VCC = V_BCKP = 3.3 V (GPS) 
+26 
+mA 
+IVCC @ Tracking 
+VCC = V_BCKP = 3.3 V (GPS) 
+22 
+mA 
+IVCC @ Acquisition 
+VCC = V_BCKP = 3.3 V (GPS + 
+GLONASS) 
+30 
+mA 
+IVCC @ Tracking 
+VCC = V_BCKP = 3.3 V (GPS + 
+GLONASS) 
+26 
+mA 
+IVCC @ Standby 
+VCC = V_BCKP = 3.3 V 
+1.0 
+mA 
+NOTES 

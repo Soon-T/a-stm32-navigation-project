@@ -1,0 +1,20 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 19 of 20  
+Formal release date: 4/3/2019 
+SOLDERING RECOMMENDATIONS 
+MEMSIC magnetic sensor is capable of withstanding an MSL3 / 260ºC solder reflow. Following is the reflow profile: 
+Note: 
+ 
+This is the reflow profile for Pb free process 
+ 
+The peak temperature on the sensor surface should be limited under 260℃ for no more than 10 seconds. 
+ 
+Reflow conditions recommended by solder paste should be followed to get the best SMT quality. 
+ 
+Maximum 3 SMT cycles 
+ 
+Second and third reflow cycle should be applied after device has cooled down to 25℃ (room temperature) 
+ 
+If the part is mounted manually, please ensure the temperature does not exceed 260℃ for 10 seconds. 
+ 

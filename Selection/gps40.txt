@@ -1,0 +1,57 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+39 / 51 
+ 
+1.
+The tracking current is tested in the following conditions:
+
+At Cold Start, 10 minutes after First Fix.
+
+At Hot Start, 15 seconds after First Fix.
+2.
+For the backup mode current consumption test, please refer to Chapter 3.4.3.
+5.4. Reliability Test 
+Table 14: Reliability Test 
+5.5. ESD Protection 
+L86 module is an ESD sensitive device. ESD protection precautions should be emphasized. Proper ESD 
+handing and packaging procedures must be followed throughout the processing, handling and operation 
+of any application. Please note that the following measures are good for ESD protection during module 
+handling. 
+IBCKP @ Backup 
+V_BCKP = 3.3 V 
+7 
+µA 
+Test Item 
+Conditions 
+Standard 
+Thermal Shock
+–30 °C to +80 °C, 144 cycles
+GB/T 2423.22-2002 Test 
+Na
+IEC 68-2-14 Na
+Damp Heat, Cyclic
++55 °C; > 90% RH 6 cycles for 144 hours
+IEC 68-2-30 Db Test
+Vibration Shock
+5–20 Hz, 0.96 m2/s3; 20–500 Hz, 0.96 
+m2/s3-3 dB/oct, 1 hour/axis; no function
+2423.13-1997 Test Fdb
+IEC 68-2-36 Fdb Test
+Heat Test
+85 °C, 2 hours, operational
+GB/T 2423.1-2001 Ab
+IEC 68-2-1 Test
+Cold Test
+–40 °C, 2 hours, operational
+GB/T 2423.1-2001 Ab
+IEC 68-2-1 Test
+Heat Soak
+90 °C, 72 hours, non-operational
+GB/T 2423.2-2001 Bb
+IEC 68-2-2 Test B
+Cold Soak
+–45 °C, 72 hours, non-operational
+GB/T 2423.1-2001 A
+IEC 68-2-1 Test
+NOTES 

@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "Return")(type "KiCad")(uri "${KIPRJMOD}/Return.pretty")(options "")(descr "On-board footprints")))

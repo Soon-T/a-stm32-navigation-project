@@ -1,0 +1,33 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+36 / 51 
+Example 
+“OPEN” is displayed in the GPTXT sentence as below: 
+Figure 24: Active Antenna Status Description in GPTXT 
+Table 10: GPTXT — Status of Antenna 
+The pin “AADET_N” can also be used to indicate the status of active antenna. When active antenna is not 
+connected to EX_ANT or has poor contact with antenna feeding point, AADET_N will keep a high level to 
+indicate the absence of the active antenna. AADET_N will change to a low level when active antenna is 
+connected well. 
+Active antenna is ONLY available when the voltage of AADET_N is less than or equal to 0.7 V. 
+GPTXT 
+Display 
+Ext Active 
+Antenna Status 
+Inner Patch 
+Antenna Status 
+Attention 
+OPEN 
+Unused 
+Working
+You need to check the external active antenna 
+status if the active antenna is used.   
+OK 
+Working
+Unused
+SHORT 
+Short 
+Working 
+Please check the external active antenna 
+NOTE 

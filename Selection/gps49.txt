@@ -1,0 +1,25 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+48 / 51 
+7.3.1. Tape and Reel Packaging 
+Figure 31: Tape and Reel Specifications (Unit: mm) 
+Table 16: Reel Packaging 
+7.4. Ordering Information 
+Table 17: Ordering Information 
+Model Name 
+MOQ for MP 
+Minimum Package: 250pcs 
+Minimum Package x 4 = 1000 pcs 
+L86
+250 pcs 
+Size: 370 mm × 350 mm × 56 mm
+N.W: 1.5 kg
+G.W: 2.25 kg
+Size: 380 mm × 250 mm × 365 mm
+N.W: 6.1 kg
+G.W: 9.4 kg
+Model Name 
+Ordering Code 
+L86
+L86-M33 

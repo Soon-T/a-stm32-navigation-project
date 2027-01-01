@@ -1,0 +1,64 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+16 / 51 
+For more details about MTK proprietary protocol, please refer to document [2]. 
+3.4.1. Full on Mode 
+Full on mode includes tracking mode and acquisition mode. Acquisition mode is defined as the mode in 
+which the module starts searching satellites and determining the visible satellites, coarse carrier 
+frequency and code phase of satellite signals. When the acquisition is completed, it switches to tracking 
+mode automatically. Tracking mode is defined as the mode in which the module keeps tracking satellites 
+and demodulates the navigation data from the specific satellites. 
+When the combination of VCC and V_BCKP is valid, the module will enter full on mode automatically and 
+follow the default configurations as below. For more details, refer to Chapter 3.3 about internal power 
+construction. PMTK commands can also be used to change the configurations to satisfy particular 
+requirements.  
+Table 5: Default Configurations 
+Standby 
+N/A 
+N/A 
+Send any  
+data via UART 
+N/A 
+N/A 
+Full on 
+Refer to  
+Chapter 3.4.3 
+PMTK161 
+N/A 
+Refer to 
+Chapter 3.4.4 
+Refer to  
+Chapter 3.4.5 
+Periodic 
+N/A 
+N/A 
+Refer to  
+Chapter 3.4.4 
+N/A 
+N/A 
+AlwaysLocateTM 
+N/A 
+N/A 
+Refer to  
+Chapter 3.4.5 
+N/A 
+N/A 
+Item 
+Configuration 
+Comment 
+Baud Rate
+9600 bps
+Protocol 
+NMEA 
+RMC, VTG, GGA, GSA, GSV, GLL and GPTXT 
+(MTK proprietary protocol) 
+Update Rate 
+1 Hz 
+SBAS 
+Enable 
+AIC 
+Enable 
+LOCUS 
+Disable 
+NOTE 

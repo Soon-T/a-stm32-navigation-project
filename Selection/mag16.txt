@@ -1,0 +1,153 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 16 of 20  
+Formal release date: 4/3/2019 
+ 
+ 
+Bit Name 
+Description 
+CM_Freq[2:0] 
+These bits determine how often the chip will take measurements in Continuous 
+Measurement Mode. The frequency is based on the assumption that BW[1:0] = 00. 
+ 
+ 
+ 
+ 
+ 
+CM_Freq [2:0] 
+Frequency (Typical) 
+000 
+Continuous Measurement Mode is off.  
+001 
+1Hz 
+010 
+10 Hz 
+011 
+20Hz 
+100 
+50 Hz 
+101 
+100 Hz 
+110 (BW=01) 
+200Hz 
+111 (BW=11) 
+1000 Hz 
+Cmm_en 
+Writing “1” will enable the continuous mode. In order to enter the continuous mode, 
+CM_Freq[2:0] cannot be 000. 
+Prd_set[2:0] 
+These bits determine how often the chip will do a set operation. The device will perform a 
+SET automatically per the setting in below table. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Prd_set [2:0] 
+Times of measurement 
+000 
+1 
+001 
+25 
+010 
+75 
+011 
+100 
+100 
+250 
+101 
+500 
+110 
+1000 
+111 
+2000 
+En_prd_set 
+Writing “1” will enable the feature of periodic set. This feature needs to work with both 
+Auto_SR_en and Cmm_en bits set to 1. 
+Internal Control 3 
+Control 
+Register 3 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 0CH 
+reserved 
+Spi_3w 
+reserved 
+St_enm 
+St_enp 
+reserved 
+Reset Value 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+Mode 
+W 
+W 
+W 
+W 
+W 
+W 
+W 
+W 
+ 
+Bit Name 
+Description  
+St_enp 
+Writing “1” will apply an extra current flowing from the positive end to the negative end of an 
+internal coil and result in an extra magnetic field. This feature can be used to check whether the 
+sensor has been saturated.  
+ 
+St_enm 
+Writing “1” will apply an extra current flowing from the negative end to the positive end of an 
+internal coil and result in an extra magnetic field. This feature can be used to check whether the 
+sensor has been saturated.  
+ 
+Spi_3w 
+Writing a 1 into this location will put the device into 3-wire SPI mode. 
+Product ID1 
+Product ID 1 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 2FH 
+Product ID1[7:0] 
+Reset Value 
+0 
+0 
+1 
+1 
+0 
+0 
+0 
+0 
+Mode 
+R 
+R 
+R 
+R 
+R 
+R 
+R 
+R 

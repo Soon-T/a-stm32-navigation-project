@@ -1,0 +1,39 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 6 of 20 
+ 
+Formal release date: 4/3/2019 
+SPI Read 
+ 
+ 
+ 
+The SPI Read command is performed with 16 clocks pulses. Multiple byte read command is performed adding blocks 
+of 8 clocks pulses at the previous one. 
+ 
+bit 0: READ bit. The value is 1. 
+bit 1: don’t care.  
+bit 2-7: address AD(5:0). This is the address field of the indexed register. 
+bit 8-15: data DO(7:0) (read mode). This is the data that will be read from the device (MSB first). 
+bit 16-... : data DO(...-8). Further data in multiple byte reading. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

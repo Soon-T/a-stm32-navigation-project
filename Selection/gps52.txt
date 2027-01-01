@@ -1,0 +1,35 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+51 / 51 
+VTG 
+Course over Ground and Ground Speed, Horizontal Course and Horizontal 
+Velocity 
+Vmax 
+Maximum Voltage Value 
+Vnom 
+Nominal Voltage Value 
+Vmin 
+Minimum Voltage Value 
+VIHmax 
+Maximum Input High Level Voltage Value 
+VIHmin 
+Minimum Input High Level Voltage Value 
+VILmax 
+Maximum Input Low Level Voltage Value 
+VILmin 
+Minimum Input Low Level Voltage Value 
+VImax 
+Absolute Maximum Input Voltage Value 
+VImin 
+Absolute Minimum Input Voltage Value 
+VOHmax 
+Maximum Output High Level Voltage Value 
+VOHmin 
+Minimum Output High Level Voltage Value 
+VOLmax 
+Maximum Output Low Level Voltage Value 
+VOLmin 
+Minimum Output Low Level Voltage Value 
+WAAS 
+Wide Area Augmentation System 

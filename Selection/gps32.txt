@@ -1,0 +1,20 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+31 / 51 
+4.1.2. PCB Design Guide 
+The radiation characteristic of antenna depends on various factors, such as the size, shape of the PCB 
+and the dielectric constant of components nearby. It is recommended to follow the rules listed below. 
+
+Keep the module at least 5 mm away from the nearest edge of the motherboard, that is, it is better to
+be placed in the center of the motherboard.
+>5mm
+>5mm
+Mother board 
+Figure 17: Recommended Distance between Module and Motherboard Edges 
+
+The position on the motherboard corresponding to the feed point of the patch antenna should be kept
+out on each layer, and the diameter of the keepout area should be not less than 2.5 mm.
+Keepout(D≥2.5mm)
+Mother board
+Figure 18: Recommended Treatment for the Feed Point of the Patch Antenna 

@@ -1,0 +1,35 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+12 / 51 
+3 Application
+The module is equipped with 12 LCC pins with 2.54 mm pitch that are connected to customer applications. 
+Interfaces of the pins are described in details in the following chapters.  
+3.1. Pin Assignment 
+2
+3
+4
+5
+GND
+1
+TXD1
+6
+11
+10
+9
+8
+12
+7
+1PPS
+AADET_N
+FORCE_ON
+NC
+GND
+V_BCKP
+VCC
+(Top View)
+L86 
+RESET
+EX_ANT
+RXD1
+Figure 2: Pin Assignment 

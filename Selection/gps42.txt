@@ -1,0 +1,8 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+41 / 51 
+6 Mechanical Dimensions
+This chapter describes the mechanical dimensions of the module. 
+6.1. Mechanical Dimensions of the Module 
+Figure 25: Mechanical Dimensions (Unit: mm) 

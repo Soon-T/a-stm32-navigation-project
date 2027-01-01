@@ -1,0 +1,169 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 10 of 20  
+Formal release date: 4/3/2019 
+THEORY OF OPERATION 
+The Anisotropic Magneto-Resistive (AMR) sensors are 
+special resistors made of permalloy thin film deposited 
+on a silicon wafer. During manufacturing, a strong 
+magnetic field is applied to the film to orient its magnetic 
+domains in the same direction, establishing a 
+magnetization vector. Subsequently, an external 
+magnetic field applied perpendicularly to the sides of 
+the film causes the magnetization to rotate and change 
+angle. This effect causes the film’s resistance to vary 
+with the intensity of the applied magnetic field. The 
+MEMSIC 
+AMR 
+sensor 
+is 
+incorporated 
+into 
+a 
+Wheatstone bridge configuration to maximize Signal to 
+Noise ratio. A change in magnetic field produces a 
+proportional change in differential voltage across the 
+Wheatstone bridge. 
+However, the influence of a strong magnetic field (more 
+than 10 G) in any direction could upset, or flip, the 
+polarity of the film, thus changing the sensor 
+characteristics. A strong restoring magnetic field must 
+be applied momentarily to restore, or set, the sensor 
+characteristics. The MEMSIC magnetic sensor has an 
+on-chip magnetically coupled strap: a SET/RESET 
+strap pulsed with a high current, to provide the restoring 
+magnetic field 
+EXTERNAL CIRCUITRY CONNECTION 
+The MMC5983MA was designed for flexible power 
+connections to support existing and new designs. It can 
+operate from a single 2.8V to 3.6V supply or from dual 
+supplies using a 2.8V to 3.6V VDD supply and a 2.8V 
+to 3.6V VDDIO supply. The circuit connection diagrams 
+below illustrate power supply connection options. 
+1
+2
+3
+4
+12
+11
+10
+9
+5
+6
+7
+8
+16
+15
+14
+13
+VDD
+NC
+SPI_CS
+NC
+GND
+CAP
+GND
+VDDIO
+NC
+INT
+SDA/SPI_SDI
+NC
+NC
+NC
+SPI_SDO
+1uF
+10uF
+Power
+2.8~3.6V
+2.7K
+SCL/SPI_SCK
+VIO
+2.8~3.6V
+2.7K
+ 
+<Top View> 
+I2C Dual Supply Connection 
+1
+2
+3
+4
+12
+11
+10
+9
+5
+6
+7
+8
+16
+15
+14
+13
+VDD
+NC
+SPI_CS
+NC
+GND
+CAP
+GND
+VDDIO
+NC
+INT
+SDA/SPI_SDI
+NC
+NC
+NC
+SPI_SDO
+1uF
+10uF
+Power
+2.8~3.6V
+2.7K
+SCL/SPI_SCK
+2.7K
+ 
+ 
+<Top View> 
+I2C Single Supply Connection 
+1
+2
+3
+4
+12
+11
+10
+9
+5
+6
+7
+8
+16
+15
+14
+13
+VDD
+NC
+SPI_CS
+NC
+GND
+CAP
+GND
+VDDIO
+NC
+INT
+SDA/SPI_SDI
+NC
+NC
+NC
+SPI_SDO
+1uF
+10uF
+Power
+2.8~3.6V
+SCL/SPI_SCK
+VIO
+2.8~3.6V
+ 
+<Top View> 
+SPI Dual Supply Connection 
+ 

@@ -1,0 +1,57 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+14 / 51 
+3.3. Power Supply 
+VCC pin supplies power for BB, RF, I/O, LNA, short protection and antenna detection circuit. The load 
+current of VCC varies according to the VCC level, processor load, the number of tracked satellites and the 
+rate of satellite re-acquisition. Using external active antenna will consume an additional current about 10 
+mA from our module. It is important to supply sufficient current and make the power clean and stable. The 
+decouple combination of 10 μF and 100 nF capacitor is recommended nearby VCC pin. 
+The V_BCKP pin supplies power for RTC domain. It should be valid when powering on the module. The 
+voltage of RTC domain ranges from 2 V to 4.3 V. In order to achieve a better TTFF, RTC domain should 
+be valid all the time. It can supply power for SRAM memory in RTC domain which contains all the 
+necessary GNSS information for quick start-up and a small amount of user configuration variables. For 
+more details about Backup, refer to Chapter 3.4.3. 
+The module’s internal power construction is shown below. 
+VCC supplies power for PMU, and V_BCKP supplies power for RTC domain. FORCE_ON signal 
+highlighted in red in the following figure belongs to RTC domain and can be used to turn on/off the switch. 
+The following actions will turn on or off the switch: 
+
+The switch will be turned off by default when VCC & V_BCKP is supplying power.
+
+Based on the step above, FORCE_ON open or low and sending PMTK command can turn on the
+switch (full on  backup).
+
+Based on the step above, FORCE_ON logic high can turn off the switch (backup  full on).
+second 
+VOHmin = 2.4 V 
+VOHnom = 2.8 V 
+the pulse width is 100 ms. If 
+unused, keep this pin open. 
+FORCE_O
+N 
+7 
+I 
+Logic high will 
+force module to 
+be waked up 
+from backup 
+mode 
+VILmin = –0.3 V 
+VILmax = 0.7 V 
+VIHmin = 2.1 V 
+VIHmax = 3.1 V 
+Keep this pin open or pulled 
+low before entering into 
+backup mode. 
+It belongs to RTC domain. 
+If unused, keep this pin open. 
+AADET_N  8 
+O 
+Active antenna 
+detection 
+VOLmax = 0.7 V 
+VOHmin = 1.3 V 
+If unused, keep this pin open. 
+Refer to Chapter 4.3. 

@@ -1,0 +1,37 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+21 / 51 
+The following figure shows the operation of periodic mode. When you send PMTK command, the module 
+will be in the full on mode firstly. After several minutes, the module will enter the periodic mode and follow 
+the parameters set by you. When the module fails to fix the position in Run_time, the module will switch 
+to 2nd_run_time and 2nd_sleep_time automatically. As long as the module fixes the position again, the 
+module will return to Run_time and Sleep_time.  
+Power
+Run_time
+Run_time
+Sleep_time Sleep_time
+2nd_run_time
+2nd_sleep_time
+Run_time Run_time
+Sleep_time Sleep_time
+Full on
+2nd_run_time
+2nd_sleep_time
+Figure 7: Periodic Mode 
+Please ensure the module is in the tracking state before entering into periodic mode. Otherwise, the 
+module will have a risk of failure to track the satellites. If GNSS module is located in weak signal 
+environment, it is better to set a longer 2nd_run_time to ensure the success of reacquisition.  
+The average current value can be calculated by the following formula: 
+Iperiodic = (Itracking × T1 + Istandby/backup × T2) / (T1 + T2) 
+(T1: Run_time, T2: Sleep_time) 
+Example 
+PMTK225,2,3000,12000,18000,72000*15 for periodic mode with 3s in tracking mode and 12s in standby 
+mode based on GPS&GLONASS. The average current consumption is calculated as below: 
+Iperiodic = (Itracking × T1 + Istandby × T2) / (T1 + T2) = (26 mA × 3 s + 1 mA × 12 s) / (3 s + 12 s) = 6 (mA) 
+PMTK225,1,3000,12000,18000,72000*16 for periodic mode with 3s in tracking mode and 12s in backup 
+mode based on GPS&GLONASS. The average current consumption is calculated as below: 
+Iperiodic = (Itracking × T1 + I backup × T2) / (T1 + T2) = (26 mA × 3 s + 0.007 mA×12 s) / (3 s + 12 s) ≈ 5.2 (mA) 
+3.4.5. AlwaysLocateTM Mode 
+AlwaysLocateTM is an intelligent power saving mode. It contains AlwaysLocateTM backup mode and 
+AlwaysLocateTM standby mode. 

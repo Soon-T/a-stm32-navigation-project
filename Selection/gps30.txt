@@ -1,0 +1,48 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+29 / 51 
+4 Antenna Interfaces
+L86 GNSS module supports both GPS and GLONASS systems. The LNA is embedded for better 
+performance. It is an ultra-compact module with embedded 18.4 mm × 18.4 mm × 4.0 mm patch antenna. 
+In addition, L86 module can also support external active antenna, and the RF signal is obtained from the 
+EX_ANT pin. Both internal patch signal and external active antenna signal are intelligently switched 
+through SPDT. 
+4.1. Internal Patch Antenna 
+4.1.1. 18.4×18.4×4 Patch Antenna 
+The quality of the embedded GNSS antenna is crucial to the overall sensitivity of the GNSS system. L86 
+module offers an on-module patch antenna. An 18.4 mm × 18.4 mm × 4.0 mm high-performance patch 
+antenna is chosen for reducing product size. This antenna is specially designed for satellite reception 
+applications, and it has excellent stability and sensitivity to consistently provide high signal reception 
+efficiency. The specification of the antenna used by L86 module is described in following table. 
+Table 8: Antenna Specification for L86 Module with Ground Plane 100 mm × 60 mm 
+Antenna Type 
+Parameter 
+Specification 
+Notes 
+Patch Antenna 
+Size 
+18.4 mm × 18.4 mm × 4.0 mm 
+Range of Receiving 
+Frequency 
+GPS: 1575.42 ±1.023 MHz 
+GLONASS: 1598.0625–1605.375 MHz 
+Impendence 
+50 Ω 
+Bandwidth 
+10 MHz minimum 
+Return Loss ≤ –10 dB 
+Frequency 
+Temperature 
+Coefficient (TF) 
+0 ±20 ppm/°C 
+–40 °C to +85 °C 
+Polarization 
+RHCP 
+Right Hand Circular 
+Polarization  
+Gain at Zenith 
+Typ. 4.0 dBi 
+Centre frequency 
+VSWR 
+Max. 1.5 

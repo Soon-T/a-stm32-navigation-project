@@ -1,0 +1,24 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+35 / 51 
+To ensure effective short protection function, please select a DC-open (DC-impedance between the 
+SMA’s inner signal needle and outside ground) GNSS active antenna. Customers can measure the 
+DC-impedance with a common and simple multimeter on few samples, and the value is generally in M Ω
+level. 
+4.3. Antenna Status Indicator 
+L86 module supports automatic antenna switching function. The GPTXT sentence can be used to identify 
+the status of external active antenna. 
+If ANTSTATUS=OPEN, it means external active antenna is not connected or has poor contact with 
+antenna feeding point and the internal antenna is used. 
+If ANTSTATUS=OK, it means external active antenna is connected and the module will use external 
+active antenna. 
+If ANTSTATUS=SHORT, it means active antenna is short circuited and the internal patch antenna will be 
+used automatically. 
+ 
+Because antenna short protection is enabled by default, L86 module will switch to embedded patch 
+antenna automatically in case in which external active antenna is short-circuited, which will avoid L86 
+module from damage. Meanwhile, you need to check the external active antenna. 
+Total gain: typ. > 18 dBi 
+NOTE 
+NOTE 

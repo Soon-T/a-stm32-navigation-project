@@ -1,0 +1,38 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+24 / 51 
+The restart timing of L86 module is illustrated below. 
+VIL<0.8 V
+VIH >2.0 V
+Pulldown
+> 10 ms
+RESET
+UART
+Valid
+Valid
+Invalid
+Invalid
+VCC
+> 2 ms
+Figure 11: Restart Timing 
+3.7. UART Interface 
+The module provides one universal asynchronous receiver & transmitter serial port. The module is 
+designed as DCE (Data Communication Equipment), following the traditional DCE-DTE (Data Terminal 
+Equipment) connection. The module and the client (DTE) are connected through the signals shown in the 
+following figure. It supports data baud rate from 4800 bps to 115200 bps. 
+UART port: 
+
+TXD1: Send data to the RXD signal line of DTE.
+
+RXD1: Receive data from the TXD signal line of DTE.
+ Customer(DTE)
+TXD
+RXD
+GND
+ Module(DCE)
+     UART port
+ TXD1
+ RXD1
+ GND
+Figure 12: Connection of Serial Interfaces 

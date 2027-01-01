@@ -1,0 +1,40 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+27 / 51 
+The detailed procedures of this function are illustrated bellow: 
+
+The module has fixed the position (only 3D_fixed is available);
+
+Sending PMTK command “$PMTK184,1*22” to erase internal flash;
+
+Sending PMTK command “$PMTK185,0*22” to start log;
+
+Module logs the basic information (UTC time, latitude, longitude and height) every 15 seconds to
+internal flash memory;
+
+Stop logging the information by sending “$PMTK185,1*23”;
+
+Host can get the data from the module via UART by sending“$PMTK622,1*29”.
+The raw data which host gets has to be parsed via LOCUS parser code provided by Quectel. For more 
+details, please contact Quectel technical supports. 
+3.11. Antenna Supervisor 
+Antenna Supervisor is designed to detect different external active antenna status including external active 
+antenna connection, open circuit for antenna and antenna short-circuited, and then notify the module. The 
+detections and notifications of external active antenna are listed in the following table. 
+Table 7: Status of the Antenna 
+3.12. PPS VS. NMEA 
+Pulse per Second (PPS) VS. NMEA can be used in time service. The latency range of the beginning of 
+UART Tx is between 465 ms and 485 ms, and behind the rising edge of PPS. 
+Status of the Antenna 
+EXT/Patch
+NMEA Message
+External Active Antenna is not Inserted
+Patch
+OPEN
+External Active Antenna is Inserted and Worked Normally
+EXT
+OK
+External Active Antenna is Inserted but Short-circuited 
+Patch
+SHORT

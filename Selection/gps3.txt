@@ -1,0 +1,41 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+2 / 51 
+About the Document 
+Revision History 
+Version 
+Date 
+Author 
+Description 
+1.0 
+2014-09-04 
+King HAO 
+Initial 
+1.1 
+2015-11-09 
+Neil WU 
+1.
+Added the description of PPS VS. NMEA.
+2.
+Added note for the position of pin 1.
+3.
+Modified current consumption of backup mode.
+4.
+Modified the PCB design guide.
+1.2 
+2016-04-22 
+Neil WU 
+Modified the PCB design guide. 
+1.3 
+2020-04-29 
+Andy ZHAO 
+1.
+Updated the description about the backup mode
+in Chapter 3.4.3.
+2.
+Added the information about the power-on
+sequence of the module in Chapter 3.5.
+3.
+Updated the module thickness in Chapter 6.1,
+VCC and V_BCKP voltage ranges in Chapter 3.2.

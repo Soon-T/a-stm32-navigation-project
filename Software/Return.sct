@@ -1,0 +1,10 @@
+LR_ROM 0x08000000 0x0000F800 {
+ ER_ROM 0x08000000 0x0000F800 {
+  main.o (VECTORS, +First)
+  *(InRoot$$Sections)
+  .ANY (+RO)
+ }
+ RW_RAM 0x20000000 0x00004000 {
+  .ANY (+RW +ZI)
+ }
+}

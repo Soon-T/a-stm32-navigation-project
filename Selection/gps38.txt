@@ -1,0 +1,38 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+37 / 51 
+5 Electrical, Reliability and Radio
+Characteristics 
+5.1. Absolute Maximum Ratings 
+Absolute maximum ratings for power supply and voltage on digital pins of the module are listed in the 
+following table. 
+Table 11: Absolute Maximum Ratings 
+When in a condition with parameters exceeding the “absolute maximum ratings”, the device may be 
+permanently damaged. The product is not protected against overvoltage or reversed voltage. Thus, it is 
+necessary to utilize appropriate protection diodes to keep voltage spikes within the parameters given in 
+the table above. 
+Parameter 
+Min. 
+Max. 
+Unit 
+Power Supply Voltage (VCC)
+–0.3
+4.5 
+V
+Backup Battery Voltage (V_BCKP)
+–0.3
+4.5 
+V
+Input Voltage at Digital Pins
+–0.3
+3.6
+V
+Input Power at EX_ANT 
+15 
+dBm 
+Storage Temperature 
+–45
+125 
+°C 
+NOTE 

@@ -1,0 +1,27 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+7 / 51 
+1 Introduction
+This document defines and specifies L86 GNSS module. Hardware interfaces, external application 
+reference circuits, mechanical size and air interface of L86 module are described in this document. 
+This document helps customers quickly understand the interface specifications, as well as electrical and 
+mechanical details of L86 module. Other documents such as L86 software application notes and user 
+guides are also provided for customers, so that the customers can use L86 module to design and set up 
+applications quickly. 
+1.1. Safety Information 
+The following safety precautions must be observed during all phases of operation, such as usage, service 
+or repair of any terminal incorporating Quectel L86 module. Manufacturers of the terminal should notify 
+users and operating personnel of the following safety information by incorporating these guidelines into all 
+manuals supplied with the product. If not so, Quectel assumes no liability for customers’ failure to comply 
+with these precautions.  
+Ensure the use of the product conforms to the local safety and environment 
+regulations, and is allowed in the country and the environment required.  
+Keep away from explosive and flammable materials. The use of electronic 
+products in extreme power supply conditions and locations with potentially 
+explosive atmospheres may cause fire and explosion accidents.  
+The product must be powered by a stable voltage source, and the wiring shall 
+conform to security precautions and fire prevention regulations.  
+Proper ESD handling procedures must be followed throughout the mounting, 
+handling and operation of any application that incorporates the module to avoid 
+ESD damages.  

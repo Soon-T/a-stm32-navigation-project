@@ -1,0 +1,56 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+50 / 51 
+GLONASS 
+Global Navigation Satellite System 
+GSA 
+GNSS DOP and Active Satellites
+GSV 
+GNSS Satellites in View
+HDOP
+Horizontal Dilution of Precision
+I/O 
+Input/Output
+Inom 
+Nominal Current 
+Imax 
+Maximum Load Current 
+Kbps 
+Kilo Bits Per Second
+LNA
+Low Noise Amplifier
+MSAS
+Multi-Functional Satellite Augmentation System
+MSL 
+Moisture Sensitive Level 
+MOQ
+Minimum Order Quantity
+NMEA
+National Marine Electronics Association
+PDOP 
+Position Dilution of Precision
+PMTK
+MTK Proprietary Protocol
+PPS
+Pulse Per Second
+PRN
+Pseudo Random Noise Code
+QZSS
+Quasi-Zenith Satellite System 
+RHCP 
+Right Hand Circular Polarization 
+RMC 
+Recommended Minimum Specific GNSS Data 
+SBAS 
+Satellite-based Augmentation System 
+SAW 
+Surface Acoustic Wave 
+SPDT 
+Single-Pole Double-Throw 
+TTFF 
+Time To First Fix 
+UART 
+Universal Asynchronous Receiver & Transmitter 
+VDOP 
+Vertical Dilution of Precision 

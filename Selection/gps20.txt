@@ -1,0 +1,33 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+19 / 51 
+The V_BCKP pin can be directly powered by an external capacitor or battery (rechargeable or 
+non-chargeable). Please refer to the following figure for RTC backup reference design. 
+RTC LDO
+MO DULE
+V_ BCKP
+Non-chargeable
+Backup Battery
+100 nF
+4.7 µF
+Figure 5: RTC Supply from Non-chargeable Battery 
+The V_BCKP pin does not support charging function for rechargeable battery. It is necessary to add an 
+external charging circuit for rechargeable batteries. 
+RTC LDO
+MO DULE
+V_ BCKP
+Chargeabl e
+Backup Battery
+100 nF
+4.7 µF
+1K
+VCC
+Charging Circuit
+Figure 6: Reference Charging Circuit for Chargeable Battery 
+Coin-type rechargeable capacitor from Seiko (http://www.sii.co.jp/en/) can be used and Schottky diode 
+from ON Semiconductor (http://www.onsemi.com/) is recommended to be used here for its low voltage 
+drop. 
+3.4.4. Periodic Mode 
+Periodic mode is a mode of switching between the full on mode and standby/backup mode periodically to 
+reduce power consumption. It contains periodic standby mode and periodic backup mode. 

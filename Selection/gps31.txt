@@ -1,0 +1,9 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+30 / 51 
+The test result of the antenna is shown in the following figure. This embedded GNSS antenna provides 
+good radiation efficiency, right hand circular polarization and optimized radiation pattern. The antenna is 
+insensitive to surroundings and has high tolerance against frequency shifts. 
+Figure 15: Matching Map of Patch Antenna 
+Figure 16: S11 Parameters of Patch Antenna 

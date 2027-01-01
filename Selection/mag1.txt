@@ -1,0 +1,89 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 1 of 20 
+Formal release date: 4/3/2019 
+ 
+ 
+±8 Gauss, High Performance 
+3-axis Magnetic Sensor 
+ 
+ 
+MMC5983MA
+FEATURES 
+ Fully integrated 3-axis magnetic sensor and 
+electronic circuits requiring fewer external 
+components  
+ Superior dynamic range and accuracy: 
+ ±8G FSR 
+ 18bits operation 
+ 0.4mG total RMS noise 
+ Enables heading accuracy of 0.5º 
+ Max output data rate of 1000Hz  
+ Industrial standard low profile package 
+3.0mm x 3.0mm x 1.0mm 
+ Degaussing with built-in SET/RESET function 
+ Eliminates thermal variation induced offset 
+error (Null field output) 
+ Clears the residual magnetization resulting 
+from strong external fields 
+ On-chip sensitivity compensation 
+ On-chip temperature sensor 
+ Data_Ready Interrupt 
+ Low power consumption 
+ 1µA power down current 
+ I2C Slave, FAST(≤400KHz) mode  
+ 3.0V single low power supply 
+ SPI interface available 
+ RoHS compliant 
+APPLICATIONS 
+ Electronic Compass & Navigation 
+ Position Sensing 
+ General Purpose Magnetic Field 
+Measurements 
+DESCRIPTION 
+The MMC5983MA is an AEC-Q100 qualified complete 
+3-axis magnetic sensor with on-chip signal processing 
+and integrated I2C/SPI bus suitable for use in 
+automotive applications. The device can be connected 
+directly to a microprocessor, eliminating the need for 
+A/D converters or timing resources.  
+ 
+ 
+It can measure magnetic fields within the full scale 
+range of 8 Gauss (G), with 0.25mG/0.0625mG per 
+LSB resolution at 16bits/18bits operation mode and 0.4 
+mG total RMS noise level, enabling heading accuracy 
+of 0.5º in electronic compass applications. 
+An integrated SET/RESET function provides for the 
+elimination of error due to Null Field output change with 
+temperature. 
+Temperature 
+information 
+from 
+the 
+integrated temperature sensor is available over the I2C 
+Interface. The SET/RESET function can be performed 
+for each measurement, periodically, or when the 
+temperature changes by a predetermined amount as 
+the specific application requires. 
+In addition, the SET/RESET function clears the sensors 
+of any residual magnetic polarization resulting from 
+exposure to strong external magnets. 
+The MMC5983MA is packaged in a low profile LGA 
+package and an operating temperature range from -
+40C to +105C. 
+The MMC5983MA provides an I2C digital output with 
+400 KHz, fast mode operation, and a 10MHz SPI digital 
+output. 
+ 
+ 
+ 
+ 
+Information furnished by MEMSIC is believed to be accurate and reliable.  
+However, no responsibility is assumed by MEMSIC for its use, or for any 
+infringements of patents or other rights of third parties which may result from 
+its use.  No license is granted by implication or otherwise under any patent or 
+patent rights of MEMSIC.
+ 
+www.memsic.com 
+FUNCTIONAL BLOCK DIAGRAM 

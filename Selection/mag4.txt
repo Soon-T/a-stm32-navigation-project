@@ -1,0 +1,62 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 4 of 20 
+ 
+Formal release date: 4/3/2019 
+  
+SPI INTERFACE I/O CHARACTERISTICS (VIO=3.0V) 
+ 
+ 
+Parameter 
+ 
+Symbol 
+Value 1 
+Unit 
+Min. 
+Typ. 
+Max. 
+SPI clock cycle 
+tc(SCK) 
+100 
+ns 
+SPI clock frequency 
+fc(SCK) 
+ 
+10 
+MHz 
+CS setup time 
+tsu(CS) 
+6 
+ 
+ns 
+CS hold time 
+th(CS) 
+8 
+ 
+SDI input setup time 
+tsu(SI) 
+5 
+ 
+SDI input hold time 
+      th(SI) 
+15 
+ 
+SDO valid output time 
+tv(SO) 
+ 
+50 
+SDO output hold time 
+th(SO) 
+9 
+ 
+SDO output disable time 
+ tdis(SO) 
+ 
+50 
+1. 
+Values are guaranteed at 10 MHz clock frequency for SPI, based on characterization results, not tested in production. 
+ 
+ 
+Timing Definition 
+ 
+ 

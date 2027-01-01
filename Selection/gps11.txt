@@ -1,0 +1,75 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+10 / 51 
+1.
+The power consumption is measured in open sky with internal patch antenna. Meanwhile, EASY, AIC
+and SBAS are enabled.
+2.
+If the external active antenna is used, VCC pin will supply power for external active antenna. The
+typical additional current consumption is about 10 mA @ 3.3 V.
+3.
+The performance of external active antenna is similar to that of internal patch antenna expect for
+power consumption.
+4.
+For more details about current consumption of backup mode, please refer to Chapter 3.4.3.
+2.3. Block Diagram 
+The following figure shows a block diagram of L86 module. It consists of a single chip GNSS IC which 
+includes the RF part and Baseband part, a SPDT, a patch antenna, a LNA, a SAW filter, a TCXO, a 
+crystal oscillator, and short protection and antenna detection circuit for active antenna. 
+TCXO 
+26M 
+Active
+Interference
+Cancellation
+SAW 
+Filter
+LNA
+GNSS
+Engine
+ARM7
+Processor
+Flash
+RAM
+ROM
+Peripheral
+Controller
+RTC
+RF Front 
+End
+Integrated
+ LNA
+Fractional-N
+Synthesizer
+PMU
+EX_ANT
+SPDT
+Active
+Antenna
+Detection
+GPIO
+Protection
+Circuit
+XTAL 32.768K
+1PPS
+AADET_N
+RESET
+VCC
+V_BCKP
+FORCE_ON
+UART
+Patch 
+Antenna
+Figure 1: Block Diagram 
+input and firmware upgrade 
+Temperature Range 
+
+Normal operation: –40 °C to +85 °C
+
+Storage temperature: –45 °C to +125 °C
+Physical Characteristics 
+
+Size: 18.4 ±0.15 mm × 18.4 ±0.15 mm × 6.95 ±0.1 mm
+
+Weight: Approx. 7.6 g
+NOTES 

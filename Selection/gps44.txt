@@ -1,0 +1,12 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+43 / 51 
+Figure 27: Recommended Footprint (Unit: mm) 
+For easy maintenance, please keep a distance of at least 3 mm between the module and other 
+components on the motherboard. 
+NOTE 
+1 
+6 
+7
+12 

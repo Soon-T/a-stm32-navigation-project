@@ -1,0 +1,164 @@
+ 
+MEMSIC MMC5983MA Rev A 
+Page 13 of 20  
+Formal release date: 4/3/2019 
+REGISTER MAP 
+Register Name 
+Address 
+Description 
+Xout0 
+00H 
+Xout [17:10] 
+Xout1 
+01H 
+Xout [9:2] 
+Yout0 
+02H 
+Yout [17:10] 
+Yout1 
+03H 
+Yout [9:2] 
+Zout0 
+04H 
+Zout [17:10] 
+Zout1 
+05H 
+Zout [9:2] 
+XYZout2 
+06H 
+Xout[1:0], Yout[1:0], Zout[1:0] 
+Tout 
+07H 
+Temperature output 
+Status 
+08H 
+Device status 
+Internal control 0 
+09H 
+Control register 0 
+Internal control 1 
+0AH 
+Control register 1 
+Internal control 2 
+0BH 
+Control register 2 
+Internal control 3 
+0CH 
+Control register 3 
+Product ID 1 
+2FH 
+Product ID 
+ 
+Register Details 
+Xout0, Xout1, XYZout2 
+Xout0 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 00H 
+Xout[17:10] 
+Mode 
+R 
+ 
+Xout1 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 01H 
+Xout[9:2] 
+Mode 
+R 
+ 
+ 
+XYZout2 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 06H 
+Xout[1:0] 
+Yout[1:0] 
+Zout[1:0] 
+0 
+0 
+Mode 
+R 
+ 
+X-axis output, unsigned format.  
+X-axis output 
+Data 
+16bits operation mode 
+Xout[17:2] 
+18bits operation mode 
+Xout[17:0] 
+ 
+Yout0, Yout1, XYZout2 
+Yout0 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 02H 
+Yout[17:10] 
+Mode 
+R 
+ 
+Yout1 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 03H 
+Yout[9:2] 
+Mode 
+R 
+ 
+ 
+XYZout2 
+7 
+6 
+5 
+4 
+3 
+2 
+1 
+0 
+Addr: 06H 
+Xout[1:0] 
+Yout[1:0] 
+Zout[1:0] 
+0 
+0 
+Mode 
+R 
+ 
+Y-axis output, unsigned format.  
+Y-axis output 
+Data 
+16bits operation mode 
+Yout[17:2] 
+18bits operation mode 
+Yout[17:0] 
+ 

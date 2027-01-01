@@ -1,0 +1,30 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+22 / 51 
+AlwaysLocateTM standby mode allows the module to switch automatically between full on mode and 
+standby mode. According to the environmental and motion conditions, the module can adaptively adjust 
+the full on time and standby time to achieve a balance between positioning accuracy and power 
+consumption. The returning of “$PMTK001,225,3*35” from the module in response to the sent 
+“$PMTK225,8*23” indicates that the module accesses AlwaysLocateTM standby mode successfully. This 
+mode will facilitate power saving. Sending “$PMTK225,0*2B” in any time will enable the module to return 
+to the full on mode. 
+AlwaysLocateTM backup mode is similar to AlwaysLocateTM standby mode. The difference is that in 
+AlwaysLocateTM backup mode, switching between full on mode and backup mode can be performed 
+automatically. The PMTK command to enter AlwaysLocateTM backup mode is “$PMTK225,9*22”. Pulling 
+FORCE_ON high and sending “$PMTK225,0*2B” immediately will enable the module to return to the full 
+on mode. 
+The positioning accuracy in AlwaysLocateTM mode will be decreased, especially at high speed. The 
+following figure shows the power consumption of L86 module in different daily scenes when 
+AlwaysLocateTM mode is enabled. 
+Figure 8: AlwaysLocateTM Mode 
+Example 
+The typical average consumption is about 4.0 mA in AlwaysLocateTM standby mode and 3.5 mA in 
+AlwaysLocateTM backup mode. 
+1.
+Power consumption is measured in GPS and GLONASS system under outdoor static mode with
+patch antenna. Using external active antenna will increase the power consumption.
+2.
+Before entering into AlwaysLocateTM backup mode, please ensure FORCE_ON pin is open or low,
+and power supply for V_BCKP is alive.
+NOTES 

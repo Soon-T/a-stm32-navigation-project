@@ -1,0 +1,47 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+33 / 51 
+
+Make sure the microcontroller, crystal, LCD, camera and other high-speed components and
+interfaces are placed on the opposite side of the module, and keep them away from the module as
+far as possible, such as in diagonal position of the motherboard.
+Mother board 
+.
+GPS Module
+Micro-
+controller
+Brown Background:Top
+Green Background: Bottom
+30mm×30mm ground plane
+Crystal
+LCD InterFace
+Camera Interface
+SRAM
+Power Unit
+Figure 21: Recommended Placement of GNSS Module 
+
+Make sure interfering signals (USB, LCD, Camera, Crystal, etc.) are on inner layer and shielded by
+ground plane, and keep them and their vias far away from the module.
+
+Make sure RF system such as BT/WIFI/GSM is on the opposite side of the module, and keep them
+away from the module as far as possible, such as in diagonal position of the board.
+Mother board 
+.
+GPS Module
+Micro-
+controller
+Brown Background:Top
+Green Background: Bottom
+30mm×30mm ground plane
+Crystal
+LCD InterFace
+Camera Interface
+SRAM
+Power Unit
+Figure 22: Recommended Placement of GNSS Module with the RF System 
+
+Keep DCDC far away from the module.
+
+Device enclosure should be made of non-metal materials especially for those which are around
+antenna area. The minimum distance between antenna and enclosure is 3 mm.

@@ -1,0 +1,32 @@
+GNSS Module Series 
+L86 Hardware Design 
+L86_Hardware_Design 
+26 / 51 
+3.8. EASY Technology 
+EASY technology works as embedded software which can accelerate TTFF by predicting satellite 
+navigation messages from received ephemeris. The GNSS engine will calculate and predict orbit 
+information automatically up to 3 days after first receiving the broadcast ephemeris, and then save the 
+predicted information into the internal memory. GNSS engine will use the information for positioning if no 
+enough information from satellites, so the function is helpful for positioning and TTFF improvement. 
+The EASY function can reduce TTFF to 5 seconds in warm start. In this case, RTC domain should be 
+valid. In order to get enough broadcast ephemeris information from GPS satellites, the GNSS module 
+should receive the information for at least 5 minutes in good signal conditions after fixing the position.  
+EASY function is enabled by default. Command “$PMTK869,1,0*34” can be used to disable EASY. For 
+more details, please refer to the document [2]. 
+3.9. Multi-tone AIC 
+L86 module provides an advanced technology called multi-tone AIC (Active Interference Cancellation) to 
+reject RF interference which comes from other active components on the main board. 
+Up to 12 multi-tone AIC embedded in the module can provide effective narrow-band interference and 
+jamming elimination. The GNSS signal could be recovered from the jammed signal, which can ensure 
+better navigation quality. AIC is enabled by default, closing it will save about 1 mA @ VCC = 3.3 V 
+consumption. The following commands can be used to set AIC: 
+
+Enable AIC function: “$PMTK 286,1*23”.
+
+Disable AIC function: “$PMTK 286,0*22”.
+3.10. LOCUS 
+L86 module supports the embedded logger function called LOCUS. It can log position information to the 
+internal flash memory automatically when this function is enabled by sending PMTK command 
+“$PMTK185, 0*22”. Due to this function, the host can enter the sleep mode to reduce power consumption 
+and does not need to keep receiving the NMEA information all the time. The module can provide a log 
+capacity of more than 16 hours.  
